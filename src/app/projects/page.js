@@ -1,9 +1,18 @@
+
 "use client";
 
 import Navbar from "@/components/Navbar";
 import { motion } from "framer-motion";
 
 const dataProjects = [
+  {
+    title: "LogiShield",
+    linkOnly: true,
+    description:
+      "Developed an intelligent logistics platform to predict shipment delays, monitor operational disruptions, analyze route risks, and support recovery planning. Integrated demand forecasting, shipment risk prediction, route analysis, and what-if simulations into an interactive dashboard.",
+    projectUrl: "https://logishield-eta.vercel.app/"
+  },
+
   {
     title: "Digital India Dashboard",
     type: "National Data Analytics Dashboard",
@@ -115,6 +124,7 @@ export default function Projects() {
       <div className="mesh-bg"></div>
 
       <main className="min-h-screen pt-32 pb-20 px-6 max-w-7xl mx-auto matrix-grid">
+
         <div className="mb-16 max-w-2xl">
           <motion.p
             initial={{ opacity: 0 }}
@@ -135,79 +145,121 @@ export default function Projects() {
         </div>
 
         <div className="grid lg:grid-cols-2 gap-8">
+
           {dataProjects.map((proj, idx) => (
             <motion.div
               key={proj.title}
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: idx * 0.15, duration: 0.5 }}
-              className="premium-glass glow-card rounded-2xl p-6 flex flex-col justify-between"
+              className="premium-glass glow-card rounded-2xl p-6 flex flex-col justify-between min-h-[220px]"
             >
-              <div>
-                <div className="flex flex-wrap items-start justify-between gap-2 mb-4">
-                  <span className="text-xs font-mono px-3 py-1 bg-cyan-500/10 text-cyan-300 border border-cyan-500/20 rounded-full">
-                    {proj.type}
-                  </span>
 
-                  <div className="flex gap-4">
-                    {proj.metrics.map((m) => (
-                      <div key={m.label} className="text-right">
-                        <p className="text-[10px] uppercase tracking-wider text-slate-500">
-                          {m.label}
-                        </p>
-                        <p className="text-sm font-bold font-mono text-emerald-400">
-                          {m.val}
-                        </p>
-                      </div>
-                    ))}
+              {proj.linkOnly ? (
+
+                // LogiShield Project Card
+                <div className="flex flex-col flex-1 justify-between gap-6">
+
+                  <div>
+                    <h2 className="text-2xl font-bold text-white mb-4 tracking-tight">
+                      {proj.title}
+                    </h2>
+
+                    <p className="text-slate-400 text-sm leading-relaxed mb-6">
+                      {proj.description}
+                    </p>
                   </div>
-                </div>
-
-                <h2 className="text-2xl font-bold text-white mb-3 tracking-tight">
-                  {proj.title}
-                </h2>
-
-                <p className="text-slate-400 text-sm leading-relaxed mb-6">
-                  {proj.description}
-                </p>
-              </div>
-
-              <div>
-                <div className="flex flex-wrap gap-2 mb-6">
-                  {proj.tech.map((t) => (
-                    <span
-                      key={t}
-                      className="text-[11px] font-medium bg-slate-900 text-slate-300 px-2.5 py-1 rounded-md border border-slate-800"
-                    >
-                      {t}
-                    </span>
-                  ))}
-                </div>
-
-                <div className="flex items-center gap-4">
-                  <a
-                    href={proj.notebook}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="flex-1 text-center bg-cyan-500 hover:bg-cyan-400 text-[#020617] text-xs font-bold py-3 rounded-xl transition-all tracking-wider uppercase"
-                  >
-                    {proj.title === "Digital India Dashboard"
-                      ? "Live Dashboard"
-                      : "Analyze Notebook"}
-                  </a>
 
                   <a
-                    href={proj.repo}
+                    href={proj.projectUrl}
                     target="_blank"
-                    rel="noreferrer"
-                    className="flex-1 text-center bg-transparent hover:bg-white/5 border border-slate-700 hover:border-slate-500 text-slate-300 hover:text-white text-xs font-bold py-3 rounded-xl transition-all tracking-wider uppercase"
+                    rel="noopener noreferrer"
+                    className="w-full text-center bg-cyan-500 hover:bg-cyan-400 text-[#020617] text-xs font-bold py-3 rounded-xl transition-all tracking-wider uppercase"
                   >
-                    Source Code
+                    Visit Project
                   </a>
+
                 </div>
-              </div>
+
+              ) : (
+
+                // Existing Project Cards
+                <>
+                  <div>
+                    <div className="flex flex-wrap items-start justify-between gap-2 mb-4">
+
+                      <span className="text-xs font-mono px-3 py-1 bg-cyan-500/10 text-cyan-300 border border-cyan-500/20 rounded-full">
+                        {proj.type}
+                      </span>
+
+                      <div className="flex gap-4">
+                        {proj.metrics.map((m) => (
+                          <div key={m.label} className="text-right">
+                            <p className="text-[10px] uppercase tracking-wider text-slate-500">
+                              {m.label}
+                            </p>
+
+                            <p className="text-sm font-bold font-mono text-emerald-400">
+                              {m.val}
+                            </p>
+                          </div>
+                        ))}
+                      </div>
+
+                    </div>
+
+                    <h2 className="text-2xl font-bold text-white mb-3 tracking-tight">
+                      {proj.title}
+                    </h2>
+
+                    <p className="text-slate-400 text-sm leading-relaxed mb-6">
+                      {proj.description}
+                    </p>
+                  </div>
+
+                  <div>
+
+                    <div className="flex flex-wrap gap-2 mb-6">
+                      {proj.tech.map((t) => (
+                        <span
+                          key={t}
+                          className="text-[11px] font-medium bg-slate-900 text-slate-300 px-2.5 py-1 rounded-md border border-slate-800"
+                        >
+                          {t}
+                        </span>
+                      ))}
+                    </div>
+
+                    <div className="flex items-center gap-4">
+
+                      <a
+                        href={proj.notebook}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex-1 text-center bg-cyan-500 hover:bg-cyan-400 text-[#020617] text-xs font-bold py-3 rounded-xl transition-all tracking-wider uppercase"
+                      >
+                        {proj.title === "Digital India Dashboard"
+                          ? "Live Dashboard"
+                          : "Analyze Notebook"}
+                      </a>
+
+                      <a
+                        href={proj.repo}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="flex-1 text-center bg-transparent hover:bg-white/5 border border-slate-700 hover:border-slate-500 text-slate-300 hover:text-white text-xs font-bold py-3 rounded-xl transition-all tracking-wider uppercase"
+                      >
+                        Source Code
+                      </a>
+
+                    </div>
+                  </div>
+                </>
+              )}
+
             </motion.div>
           ))}
+
         </div>
       </main>
     </>
