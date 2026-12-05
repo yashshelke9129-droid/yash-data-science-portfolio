@@ -6,6 +6,26 @@ import { motion } from "framer-motion";
 
 const dataProjects = [
   {
+    title: "HITMAN 360",
+    linkOnly: true,
+    type: "Cricket Analytics & Career Intelligence",
+    description:
+      "Built a full-stack cricket career intelligence dashboard for Rohit Sharma using historical Cricsheet ball-by-ball data. Explore career and format-wise batting statistics, yearly scoring trends, competition analysis, highest-scoring innings, and a searchable match-history experience. The platform uses a FastAPI backend, PostgreSQL database, and an interactive Next.js analytics interface.",
+    projectUrl: "https://hitman-360-plum.vercel.app/",
+    repoUrl: "https://github.com/yashshelke9129-droid/HITMAN360",
+    tech: [
+      "Python",
+      "FastAPI",
+      "PostgreSQL",
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Cricsheet",
+      "Recharts"
+    ]
+  },
+
+  {
     title: "LogiShield",
     linkOnly: true,
     description:
@@ -157,10 +177,15 @@ export default function Projects() {
 
               {proj.linkOnly ? (
 
-                // LogiShield Project Card
                 <div className="flex flex-col flex-1 justify-between gap-6">
 
                   <div>
+                    {proj.type && (
+                      <span className="inline-flex text-xs font-mono px-3 py-1 mb-4 bg-cyan-500/10 text-cyan-300 border border-cyan-500/20 rounded-full">
+                        {proj.type}
+                      </span>
+                    )}
+
                     <h2 className="text-2xl font-bold text-white mb-4 tracking-tight">
                       {proj.title}
                     </h2>
@@ -168,16 +193,42 @@ export default function Projects() {
                     <p className="text-slate-400 text-sm leading-relaxed mb-6">
                       {proj.description}
                     </p>
+
+                    {proj.tech && (
+                      <div className="flex flex-wrap gap-2 mb-6">
+                        {proj.tech.map((technology) => (
+                          <span
+                            key={technology}
+                            className="text-[11px] font-medium bg-slate-900 text-slate-300 px-2.5 py-1 rounded-md border border-slate-800"
+                          >
+                            {technology}
+                          </span>
+                        ))}
+                      </div>
+                    )}
                   </div>
 
-                  <a
-                    href={proj.projectUrl}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="w-full text-center bg-cyan-500 hover:bg-cyan-400 text-[#020617] text-xs font-bold py-3 rounded-xl transition-all tracking-wider uppercase"
-                  >
-                    Visit Project
-                  </a>
+                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <a
+                      href={proj.projectUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="w-full text-center bg-cyan-500 hover:bg-cyan-400 text-[#020617] text-xs font-bold py-3 rounded-xl transition-all tracking-wider uppercase"
+                    >
+                      {proj.title === "HITMAN 360" ? "Live Dashboard" : "Visit Project"}
+                    </a>
+
+                    {proj.repoUrl && (
+                      <a
+                        href={proj.repoUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="w-full text-center bg-transparent hover:bg-white/5 border border-slate-700 hover:border-slate-500 text-slate-300 hover:text-white text-xs font-bold py-3 rounded-xl transition-all tracking-wider uppercase"
+                      >
+                        Source Code
+                      </a>
+                    )}
+                  </div>
 
                 </div>
 
