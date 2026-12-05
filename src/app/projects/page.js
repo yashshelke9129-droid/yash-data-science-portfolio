@@ -1,318 +1,224 @@
-
 "use client";
 
+import { useMemo, useState } from "react";
 import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 import { motion } from "framer-motion";
 
 const dataProjects = [
   {
     title: "HITMAN 360",
-    linkOnly: true,
     type: "Cricket Analytics & Career Intelligence",
+    category: "Sports Analytics",
+    visual: "hitman",
     description:
-      "Built a full-stack cricket career intelligence dashboard for Rohit Sharma using historical Cricsheet ball-by-ball data. Explore career and format-wise batting statistics, yearly scoring trends, competition analysis, highest-scoring innings, and a searchable match-history experience. The platform uses a FastAPI backend, PostgreSQL database, and an interactive Next.js analytics interface.",
-    projectUrl: "https://hitman-360-plum.vercel.app/",
+      "A full-stack cricket career intelligence dashboard for Rohit Sharma using historical Cricsheet ball-by-ball data. Explore career and format-wise batting statistics, yearly scoring trends, competition analysis, top innings and searchable match history.",
+    tech: ["Python", "FastAPI", "PostgreSQL", "Next.js", "React", "TypeScript", "Cricsheet"],
+    liveUrl: "https://hitman-360-plum.vercel.app/",
     repoUrl: "https://github.com/yashshelke9129-droid/HITMAN360",
-    tech: [
-      "Python",
-      "FastAPI",
-      "PostgreSQL",
-      "Next.js",
-      "React",
-      "TypeScript",
-      "Cricsheet",
-      "Recharts"
-    ]
+    liveLabel: "Live dashboard"
   },
-
   {
     title: "LogiShield",
-    linkOnly: true,
+    type: "Logistics Disruption Prediction & Recovery Intelligence",
+    category: "Full Stack",
+    visual: "logishield",
     description:
-      "Developed an intelligent logistics platform to predict shipment delays, monitor operational disruptions, analyze route risks, and support recovery planning. Integrated demand forecasting, shipment risk prediction, route analysis, and what-if simulations into an interactive dashboard.",
-    projectUrl: "https://logishield-eta.vercel.app/"
+      "An end-to-end logistics analytics platform for shipment-risk assessment and operational decision support. Its modules cover disruption monitoring, demand forecasting, route analysis, recovery planning and what-if simulation.",
+    tech: ["Python", "FastAPI", "PostgreSQL", "Next.js", "Machine Learning"],
+    liveUrl: "https://logishield-eta.vercel.app/",
+    repoUrl: "https://github.com/yashshelke9129-droid/Logishield",
+    liveLabel: "Live application"
   },
-
   {
     title: "Digital India Dashboard",
     type: "National Data Analytics Dashboard",
+    category: "Data Analytics",
+    visual: "digital",
     description:
-      "Built a comprehensive analytics dashboard exploring India's digital transformation over the last two decades. Combined datasets covering internet penetration, smartphone adoption, UPI transactions, digital payments, literacy growth, and GDP trends to generate actionable insights through interactive visualizations and data storytelling.",
-    metrics: [
-      { label: "Time Span", val: "20+ Years" },
-      { label: "Data Sources", val: "6+" }
-    ],
-    tech: [
-      "Python",
-      "Pandas",
-      "Plotly",
-      "Streamlit",
-      "Data Analytics",
-      "Data Visualization"
-    ],
-    notebook:
-      "https://digital-india-dashboard-ngvazdxdbefjr2vxvg8sse.streamlit.app/",
-    repo:
-      "https://github.com/yashshelke9129-droid/Digital-India-Dashboard"
+      "An interactive dashboard exploring India's digital transformation through datasets covering internet penetration, smartphone adoption, UPI transactions, digital payments, literacy growth and GDP trends.",
+    tech: ["Python", "Pandas", "Plotly", "Streamlit", "Data Visualization"],
+    liveUrl: "https://digital-india-dashboard-ngvazdxdbefjr2vxvg8sse.streamlit.app/",
+    repoUrl: "https://github.com/yashshelke9129-droid/Digital-India-Dashboard",
+    liveLabel: "Live dashboard"
   },
-
   {
     title: "Student Result Analysis",
-    type: "Exploratory Data Analysis (EDA)",
+    type: "Exploratory Data Analysis",
+    category: "Data Analytics",
+    visual: "student",
+    image: "/projects/result.jpeg",
     description:
-      "Conducted exhaustive statistical slicing on student batches to decipher underlying parameters determining academic success variables. Built multi-tier regression mappings to mitigate retention friction.",
-    metrics: [
-      { label: "Data Slices", val: "15k+ Records" },
-      { label: "Variables", val: "22 Features" }
-    ],
+      "An exploratory analysis workflow for examining student performance, comparing academic variables and communicating patterns through statistical summaries and visualizations.",
     tech: ["Python", "Pandas", "NumPy", "Matplotlib", "Seaborn"],
-    notebook:
-      "https://github.com/yashshelke9129-droid/student-result-analysis/blob/main/Result.ipynb",
-    repo:
-      "https://github.com/yashshelke9129-droid/student-result-analysis"
+    liveUrl: "https://github.com/yashshelke9129-droid/student-result-analysis/blob/main/Result.ipynb",
+    repoUrl: "https://github.com/yashshelke9129-droid/student-result-analysis",
+    liveLabel: "Open notebook"
   },
-
   {
     title: "Iris Flower Classification",
     type: "Supervised Learning Pipeline",
+    category: "Machine Learning",
+    visual: "iris",
+    image: "/projects/iris.png",
     description:
-      "Evaluated high-accuracy hyperparameter loops to catalog botanical taxonomy. Handled features isolation and cross-validation matrix testing across multiclass targets.",
-    metrics: [
-      { label: "Model Accuracy", val: "98.6%" },
-      { label: "F1 Score", val: "0.98" }
-    ],
-    tech: ["Scikit-Learn", "Python", "Feature Engineering", "K-Fold CV"],
-    notebook:
-      "https://github.com/yashshelke9129-droid/CodeAlpha_Iris_Flower_Classification/blob/main/CodeAlpha_Iris_Flower_Classification.ipynb",
-    repo:
-      "https://github.com/yashshelke9129-droid/CodeAlpha_Iris_Flower_Classification"
+      "A classification workflow using the Iris dataset, with feature preparation, model training and evaluation across multiple flower classes.",
+    tech: ["Scikit-learn", "Python", "Feature Engineering", "Classification"],
+    liveUrl: "https://github.com/yashshelke9129-droid/CodeAlpha_Iris_Flower_Classification/blob/main/CodeAlpha_Iris_Flower_Classification.ipynb",
+    repoUrl: "https://github.com/yashshelke9129-droid/CodeAlpha_Iris_Flower_Classification",
+    liveLabel: "Open notebook"
   },
-
   {
     title: "Car Price Prediction",
     type: "Predictive Regression Model",
+    category: "Machine Learning",
+    visual: "car",
+    image: "/projects/car.png",
     description:
-      "Implemented a clean machine learning regression pipeline designed to accurately predict automobile market values by cleaning unstructured, high-cardinality marketplace data.",
-    metrics: [
-      { label: "R² Variance Score", val: "0.91" },
-      { label: "MAE", val: "Low Deviation" }
-    ],
-    tech: ["Random Forest", "Python", "Data Wrangling", "Pandas"],
-    notebook:
-      "https://github.com/yashshelke9129-droid/CodeAlpha_Car_Price_Prediction/blob/main/CodeAlpha_Car_Price_Prediction.ipynb",
-    repo:
-      "https://github.com/yashshelke9129-droid/CodeAlpha_Car_Price_Prediction"
+      "A regression-based machine learning workflow to estimate vehicle prices, covering data preparation, feature handling, model training and evaluation.",
+    tech: ["Python", "Pandas", "Scikit-learn", "Regression"],
+    liveUrl: "https://github.com/yashshelke9129-droid/CodeAlpha_Car_Price_Prediction/blob/main/CodeAlpha_Car_Price_Prediction.ipynb",
+    repoUrl: "https://github.com/yashshelke9129-droid/CodeAlpha_Car_Price_Prediction",
+    liveLabel: "Open notebook"
   },
-
   {
-    title: "Sales Forecasting Model",
-    type: "Time-Series Predictive Analytics",
+    title: "Sales Forecasting System",
+    type: "Forecasting & Predictive Analytics",
+    category: "Data Analytics",
+    visual: "sales",
+    image: "/projects/sales.png",
     description:
-      "Modeled corporate retail parameters to accurately calculate demand curves and future revenue trajectories. Managed structural components like moving averages and seasonal shifts.",
-    metrics: [
-      { label: "Forecast Interval", val: "Quarterly" },
-      { label: "Confidence", val: "94%" }
-    ],
-    tech: ["Machine Learning", "Linear Models", "NumPy", "Matplotlib"],
-    notebook:
-      "https://github.com/yashshelke9129-droid/CodeAlpha_Sales_Prediction/blob/main/CodeAlpha_Sales_Prediction.ipynb",
-    repo:
-      "https://github.com/yashshelke9129-droid/CodeAlpha_Sales_Prediction"
+      "A predictive workflow for examining historical sales patterns and estimating future trends to support data-informed business planning.",
+    tech: ["Python", "Pandas", "NumPy", "Matplotlib", "Forecasting"],
+    liveUrl: "https://github.com/yashshelke9129-droid/CodeAlpha_Sales_Prediction/blob/main/CodeAlpha_Sales_Prediction.ipynb",
+    repoUrl: "https://github.com/yashshelke9129-droid/CodeAlpha_Sales_Prediction",
+    liveLabel: "Open notebook"
   },
-
   {
     title: "IPL Legends Analytics",
     type: "Sports Data Intelligence",
+    category: "Sports Analytics",
+    visual: "ipl",
     description:
-      "Analyzed historical IPL performance metrics to extract key success patterns and player efficacy. Utilized aggregate statistical modeling to visualize long-term consistency trends.",
-    metrics: [
-      { label: "Dataset Scope", val: "Historical" },
-      { label: "Key Insight", val: "Efficiency" }
-    ],
+      "A cricket analytics project exploring historical IPL performance metrics, player-level comparisons and statistical patterns through visual analysis.",
     tech: ["Python", "Pandas", "Matplotlib", "Seaborn"],
-    notebook:
-      "https://github.com/yashshelke9129-droid/IPL_Legends/blob/78354700a673d39abcad98c196e5327ae00ce96d/IPL_Legends_Analytics.ipynb",
-    repo:
-      "https://github.com/yashshelke9129-droid/IPL_Legends"
+    liveUrl: "https://github.com/yashshelke9129-droid/IPL_Legends/blob/78354700a673d39abcad98c196e5327ae00ce96d/IPL_Legends_Analytics.ipynb",
+    repoUrl: "https://github.com/yashshelke9129-droid/IPL_Legends",
+    liveLabel: "Open notebook"
   }
 ];
 
+const filters = ["All", "Full Stack", "Machine Learning", "Data Analytics", "Sports Analytics"];
+
 export default function Projects() {
+  const [activeFilter, setActiveFilter] = useState("All");
+  const [searchQuery, setSearchQuery] = useState("");
+
+  const visibleProjects = useMemo(() => {
+    const query = searchQuery.trim().toLowerCase();
+    return dataProjects.filter((project) => {
+      const matchesCategory = activeFilter === "All" || project.category === activeFilter;
+      const searchable = [project.title, project.type, project.description, project.category, ...project.tech].join(" ").toLowerCase();
+      return matchesCategory && (!query || searchable.includes(query));
+    });
+  }, [activeFilter, searchQuery]);
+
   return (
     <>
       <Navbar />
-      <div className="mesh-bg"></div>
+      <div className="mesh-bg" aria-hidden="true" />
+      <main className="projects-page">
+        <section className="projects-intro">
+          <p className="section-eyebrow">PORTFOLIO / SELECTED WORK</p>
+          <h1>Projects that connect<br /><span className="gradient-text">data with decisions.</span></h1>
+          <p>Explore analytics dashboards, machine learning workflows and full-stack data applications. Each project links to its live experience or working repository.</p>
+          <div className="projects-intro-meta">
+            <span><strong>08</strong> projects</span>
+            <span><strong>04</strong> focus areas</span>
+            <span>Built with Python and modern data tools</span>
+          </div>
+        </section>
 
-      <main className="min-h-screen pt-32 pb-20 px-6 max-w-7xl mx-auto matrix-grid">
+        <section className="projects-controls" aria-label="Project filters">
+          <div className="project-search">
+            <span aria-hidden="true">⌕</span>
+            <input
+              type="search"
+              value={searchQuery}
+              onChange={(event) => setSearchQuery(event.target.value)}
+              placeholder="Search projects, tools or topics..."
+              aria-label="Search projects"
+            />
+            {searchQuery && <button type="button" onClick={() => setSearchQuery("")} aria-label="Clear search">×</button>}
+          </div>
+          <div className="filter-row" role="group" aria-label="Filter by project category">
+            {filters.map((filter) => (
+              <button
+                type="button"
+                key={filter}
+                onClick={() => setActiveFilter(filter)}
+                className={"filter-chip" + (activeFilter === filter ? " active" : "")}
+                aria-pressed={activeFilter === filter}
+              >
+                {filter}
+              </button>
+            ))}
+          </div>
+        </section>
 
-        <div className="mb-16 max-w-2xl">
-          <motion.p
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            className="text-cyan-400 font-mono text-sm uppercase tracking-widest mb-3"
-          >
-            Data Analytics • Machine Learning • Visualization
-          </motion.p>
-
-          <motion.h1
-            initial={{ opacity: 0, y: -20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="text-4xl md:text-5xl font-black tracking-tight"
-          >
-            Data Science Projects
-          </motion.h1>
+        <div className="projects-results-line">
+          <span>{visibleProjects.length} PROJECT{visibleProjects.length === 1 ? "" : "S"} FOUND</span>
+          <span>SELECT A PROJECT TO EXPLORE ↗</span>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-8">
-
-          {dataProjects.map((proj, idx) => (
-            <motion.div
-              key={proj.title}
-              initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: idx * 0.15, duration: 0.5 }}
-              className="premium-glass glow-card rounded-2xl p-6 flex flex-col justify-between min-h-[220px]"
-            >
-
-              {proj.linkOnly ? (
-
-                <div className="flex flex-col flex-1 justify-between gap-6">
-
-                  <div>
-                    {proj.type && (
-                      <span className="inline-flex text-xs font-mono px-3 py-1 mb-4 bg-cyan-500/10 text-cyan-300 border border-cyan-500/20 rounded-full">
-                        {proj.type}
-                      </span>
-                    )}
-
-                    <h2 className="text-2xl font-bold text-white mb-4 tracking-tight">
-                      {proj.title}
-                    </h2>
-
-                    <p className="text-slate-400 text-sm leading-relaxed mb-6">
-                      {proj.description}
-                    </p>
-
-                    {proj.tech && (
-                      <div className="flex flex-wrap gap-2 mb-6">
-                        {proj.tech.map((technology) => (
-                          <span
-                            key={technology}
-                            className="text-[11px] font-medium bg-slate-900 text-slate-300 px-2.5 py-1 rounded-md border border-slate-800"
-                          >
-                            {technology}
-                          </span>
-                        ))}
-                      </div>
-                    )}
+        {visibleProjects.length > 0 ? (
+          <div className="projects-grid">
+            {visibleProjects.map((project, index) => (
+              <motion.article
+                key={project.title}
+                className="project-detail-card"
+                initial={{ opacity: 0, y: 18 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true, amount: 0.12 }}
+                transition={{ duration: 0.35, delay: Math.min(index * 0.04, 0.2) }}
+              >
+                {project.image ? (
+                  <div className="project-detail-image"><img src={project.image} alt={project.title + " project preview"} loading="lazy" /></div>
+                ) : (
+                  <div className={"project-detail-art project-detail-art-" + project.visual}>
+                    <span className="project-art-label">{project.category.toUpperCase()} / PROJECT</span>
+                    <strong>{project.title}</strong>
+                    <span className="project-art-lines"><i /><i /><i /><i /></span>
                   </div>
-
-                  <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                    <a
-                      href={proj.projectUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="w-full text-center bg-cyan-500 hover:bg-cyan-400 text-[#020617] text-xs font-bold py-3 rounded-xl transition-all tracking-wider uppercase"
-                    >
-                      {proj.title === "HITMAN 360" ? "Live Dashboard" : "Visit Project"}
-                    </a>
-
-                    {proj.repoUrl && (
-                      <a
-                        href={proj.repoUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="w-full text-center bg-transparent hover:bg-white/5 border border-slate-700 hover:border-slate-500 text-slate-300 hover:text-white text-xs font-bold py-3 rounded-xl transition-all tracking-wider uppercase"
-                      >
-                        Source Code
-                      </a>
-                    )}
+                )}
+                <div className="project-detail-body">
+                  <div className="project-detail-meta">
+                    <span>{project.category}</span>
+                    <span>{String(index + 1).padStart(2, "0")}</span>
                   </div>
-
+                  <p className="project-detail-type">{project.type}</p>
+                  <h2>{project.title}</h2>
+                  <p className="project-detail-description">{project.description}</p>
+                  <div className="project-detail-tags">
+                    {project.tech.map((item) => <span key={item}>{item}</span>)}
+                  </div>
+                  <div className="project-detail-actions">
+                    <a href={project.liveUrl} target="_blank" rel="noreferrer" className="primary-button">{project.liveLabel} ↗</a>
+                    <a href={project.repoUrl} target="_blank" rel="noreferrer" className="secondary-button">Source code ↗</a>
+                  </div>
                 </div>
-
-              ) : (
-
-                // Existing Project Cards
-                <>
-                  <div>
-                    <div className="flex flex-wrap items-start justify-between gap-2 mb-4">
-
-                      <span className="text-xs font-mono px-3 py-1 bg-cyan-500/10 text-cyan-300 border border-cyan-500/20 rounded-full">
-                        {proj.type}
-                      </span>
-
-                      <div className="flex gap-4">
-                        {proj.metrics.map((m) => (
-                          <div key={m.label} className="text-right">
-                            <p className="text-[10px] uppercase tracking-wider text-slate-500">
-                              {m.label}
-                            </p>
-
-                            <p className="text-sm font-bold font-mono text-emerald-400">
-                              {m.val}
-                            </p>
-                          </div>
-                        ))}
-                      </div>
-
-                    </div>
-
-                    <h2 className="text-2xl font-bold text-white mb-3 tracking-tight">
-                      {proj.title}
-                    </h2>
-
-                    <p className="text-slate-400 text-sm leading-relaxed mb-6">
-                      {proj.description}
-                    </p>
-                  </div>
-
-                  <div>
-
-                    <div className="flex flex-wrap gap-2 mb-6">
-                      {proj.tech.map((t) => (
-                        <span
-                          key={t}
-                          className="text-[11px] font-medium bg-slate-900 text-slate-300 px-2.5 py-1 rounded-md border border-slate-800"
-                        >
-                          {t}
-                        </span>
-                      ))}
-                    </div>
-
-                    <div className="flex items-center gap-4">
-
-                      <a
-                        href={proj.notebook}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="flex-1 text-center bg-cyan-500 hover:bg-cyan-400 text-[#020617] text-xs font-bold py-3 rounded-xl transition-all tracking-wider uppercase"
-                      >
-                        {proj.title === "Digital India Dashboard"
-                          ? "Live Dashboard"
-                          : "Analyze Notebook"}
-                      </a>
-
-                      <a
-                        href={proj.repo}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="flex-1 text-center bg-transparent hover:bg-white/5 border border-slate-700 hover:border-slate-500 text-slate-300 hover:text-white text-xs font-bold py-3 rounded-xl transition-all tracking-wider uppercase"
-                      >
-                        Source Code
-                      </a>
-
-                    </div>
-                  </div>
-                </>
-              )}
-
-            </motion.div>
-          ))}
-
-        </div>
+              </motion.article>
+            ))}
+          </div>
+        ) : (
+          <div className="projects-empty">
+            <h2>No matching projects</h2>
+            <p>Try another keyword or reset the selected category.</p>
+            <button type="button" onClick={() => { setSearchQuery(""); setActiveFilter("All"); }} className="secondary-button">Clear filters</button>
+          </div>
+        )}
       </main>
+      <Footer />
     </>
   );
 }

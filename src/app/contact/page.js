@@ -1,6 +1,7 @@
 "use client";
 
 import Navbar from "@/components/Navbar";
+import Footer from "@/components/Footer";
 import { useState } from "react";
 
 export default function ContactSection() {
@@ -298,6 +299,7 @@ export default function ContactSection() {
 
         </div>
       </section>
+      <Footer />
     </>
   );
 }
