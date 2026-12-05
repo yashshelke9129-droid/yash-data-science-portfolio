@@ -3,218 +3,183 @@
 import { useMemo, useState } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { motion } from "framer-motion";
 
-const dataProjects = [
+const projects = [
   {
     title: "HITMAN 360",
-    type: "Cricket Analytics & Career Intelligence",
+    type: "Cricket analytics · Full-stack application",
     category: "Sports Analytics",
-    visual: "hitman",
     description:
-      "A full-stack cricket career intelligence dashboard for Rohit Sharma using historical Cricsheet ball-by-ball data. Explore career and format-wise batting statistics, yearly scoring trends, competition analysis, top innings and searchable match history.",
-    tech: ["Python", "FastAPI", "PostgreSQL", "Next.js", "React", "TypeScript", "Cricsheet"],
-    liveUrl: "https://hitman-360-plum.vercel.app/",
-    repoUrl: "https://github.com/yashshelke9129-droid/HITMAN360",
-    liveLabel: "Live dashboard"
+      "A career dashboard for Rohit Sharma built from Cricsheet ball-by-ball data. The application brings together batting statistics, format comparisons, yearly trends, competition breakdowns and match history.",
+    tools: ["Python", "FastAPI", "PostgreSQL", "Next.js", "Cricsheet"],
+    live: "https://hitman-360-plum.vercel.app/",
+    source: "https://github.com/yashshelke9129-droid/HITMAN360"
   },
   {
     title: "LogiShield",
-    type: "Logistics Disruption Prediction & Recovery Intelligence",
+    type: "Logistics disruption prediction and recovery",
     category: "Full Stack",
-    visual: "logishield",
     description:
-      "An end-to-end logistics analytics platform for shipment-risk assessment and operational decision support. Its modules cover disruption monitoring, demand forecasting, route analysis, recovery planning and what-if simulation.",
-    tech: ["Python", "FastAPI", "PostgreSQL", "Next.js", "Machine Learning"],
-    liveUrl: "https://logishield-eta.vercel.app/",
-    repoUrl: "https://github.com/yashshelke9129-droid/Logishield",
-    liveLabel: "Live application"
+      "A logistics risk and recovery platform built around a generated environment of 100,000 shipments, 3,000 disruption records and 120 routes. It includes delay-risk prediction, demand forecasting, route analysis and what-if recovery planning.",
+    tools: ["Python", "FastAPI", "PostgreSQL", "Next.js", "Machine Learning"],
+    live: "https://logishield-eta.vercel.app/",
+    source: "https://github.com/yashshelke9129-droid/Logishield"
   },
   {
     title: "Digital India Dashboard",
-    type: "National Data Analytics Dashboard",
+    type: "Public data exploration",
     category: "Data Analytics",
-    visual: "digital",
     description:
-      "An interactive dashboard exploring India's digital transformation through datasets covering internet penetration, smartphone adoption, UPI transactions, digital payments, literacy growth and GDP trends.",
-    tech: ["Python", "Pandas", "Plotly", "Streamlit", "Data Visualization"],
-    liveUrl: "https://digital-india-dashboard-ngvazdxdbefjr2vxvg8sse.streamlit.app/",
-    repoUrl: "https://github.com/yashshelke9129-droid/Digital-India-Dashboard",
-    liveLabel: "Live dashboard"
+      "An interactive dashboard exploring India's digital transformation through internet access, smartphone adoption, UPI activity, digital payments, literacy and GDP trends.",
+    tools: ["Python", "Pandas", "Plotly", "Streamlit"],
+    live: "https://digital-india-dashboard-ngvazdxdbefjr2vxvg8sse.streamlit.app/",
+    source: "https://github.com/yashshelke9129-droid/Digital-India-Dashboard"
   },
   {
     title: "Student Result Analysis",
-    type: "Exploratory Data Analysis",
+    type: "Exploratory data analysis",
     category: "Data Analytics",
-    visual: "student",
     image: "/projects/result.jpeg",
     description:
-      "An exploratory analysis workflow for examining student performance, comparing academic variables and communicating patterns through statistical summaries and visualizations.",
-    tech: ["Python", "Pandas", "NumPy", "Matplotlib", "Seaborn"],
-    liveUrl: "https://github.com/yashshelke9129-droid/student-result-analysis/blob/main/Result.ipynb",
-    repoUrl: "https://github.com/yashshelke9129-droid/student-result-analysis",
-    liveLabel: "Open notebook"
+      "An exploratory analysis of student performance, using statistical summaries and visualizations to examine patterns across academic variables.",
+    tools: ["Python", "Pandas", "NumPy", "Matplotlib", "Seaborn"],
+    live: "https://github.com/yashshelke9129-droid/student-result-analysis/blob/main/Result.ipynb",
+    source: "https://github.com/yashshelke9129-droid/student-result-analysis"
   },
   {
     title: "Iris Flower Classification",
-    type: "Supervised Learning Pipeline",
+    type: "Supervised machine learning",
     category: "Machine Learning",
-    visual: "iris",
     image: "/projects/iris.png",
     description:
-      "A classification workflow using the Iris dataset, with feature preparation, model training and evaluation across multiple flower classes.",
-    tech: ["Scikit-learn", "Python", "Feature Engineering", "Classification"],
-    liveUrl: "https://github.com/yashshelke9129-droid/CodeAlpha_Iris_Flower_Classification/blob/main/CodeAlpha_Iris_Flower_Classification.ipynb",
-    repoUrl: "https://github.com/yashshelke9129-droid/CodeAlpha_Iris_Flower_Classification",
-    liveLabel: "Open notebook"
+      "A classification workflow using the Iris dataset, including feature preparation, model training and evaluation across flower classes.",
+    tools: ["Python", "Scikit-learn", "Feature Engineering"],
+    live: "https://github.com/yashshelke9129-droid/CodeAlpha_Iris_Flower_Classification/blob/main/CodeAlpha_Iris_Flower_Classification.ipynb",
+    source: "https://github.com/yashshelke9129-droid/CodeAlpha_Iris_Flower_Classification"
   },
   {
     title: "Car Price Prediction",
-    type: "Predictive Regression Model",
+    type: "Regression model",
     category: "Machine Learning",
-    visual: "car",
     image: "/projects/car.png",
     description:
-      "A regression-based machine learning workflow to estimate vehicle prices, covering data preparation, feature handling, model training and evaluation.",
-    tech: ["Python", "Pandas", "Scikit-learn", "Regression"],
-    liveUrl: "https://github.com/yashshelke9129-droid/CodeAlpha_Car_Price_Prediction/blob/main/CodeAlpha_Car_Price_Prediction.ipynb",
-    repoUrl: "https://github.com/yashshelke9129-droid/CodeAlpha_Car_Price_Prediction",
-    liveLabel: "Open notebook"
+      "A machine learning workflow to estimate vehicle prices, covering data preparation, feature handling, model training and evaluation.",
+    tools: ["Python", "Pandas", "Scikit-learn", "Regression"],
+    live: "https://github.com/yashshelke9129-droid/CodeAlpha_Car_Price_Prediction/blob/main/CodeAlpha_Car_Price_Prediction.ipynb",
+    source: "https://github.com/yashshelke9129-droid/CodeAlpha_Car_Price_Prediction"
   },
   {
-    title: "Sales Forecasting System",
-    type: "Forecasting & Predictive Analytics",
+    title: "Sales Forecasting",
+    type: "Predictive analytics",
     category: "Data Analytics",
-    visual: "sales",
     image: "/projects/sales.png",
     description:
-      "A predictive workflow for examining historical sales patterns and estimating future trends to support data-informed business planning.",
-    tech: ["Python", "Pandas", "NumPy", "Matplotlib", "Forecasting"],
-    liveUrl: "https://github.com/yashshelke9129-droid/CodeAlpha_Sales_Prediction/blob/main/CodeAlpha_Sales_Prediction.ipynb",
-    repoUrl: "https://github.com/yashshelke9129-droid/CodeAlpha_Sales_Prediction",
-    liveLabel: "Open notebook"
+      "A forecasting workflow for examining historical sales patterns and estimating future trends to support business planning.",
+    tools: ["Python", "Pandas", "NumPy", "Matplotlib"],
+    live: "https://github.com/yashshelke9129-droid/CodeAlpha_Sales_Prediction/blob/main/CodeAlpha_Sales_Prediction.ipynb",
+    source: "https://github.com/yashshelke9129-droid/CodeAlpha_Sales_Prediction"
   },
   {
     title: "IPL Legends Analytics",
-    type: "Sports Data Intelligence",
+    type: "Sports data analysis",
     category: "Sports Analytics",
-    visual: "ipl",
     description:
-      "A cricket analytics project exploring historical IPL performance metrics, player-level comparisons and statistical patterns through visual analysis.",
-    tech: ["Python", "Pandas", "Matplotlib", "Seaborn"],
-    liveUrl: "https://github.com/yashshelke9129-droid/IPL_Legends/blob/78354700a673d39abcad98c196e5327ae00ce96d/IPL_Legends_Analytics.ipynb",
-    repoUrl: "https://github.com/yashshelke9129-droid/IPL_Legends",
-    liveLabel: "Open notebook"
+      "An analysis of historical IPL performance metrics, looking at player-level comparisons and statistical patterns through visual analysis.",
+    tools: ["Python", "Pandas", "Matplotlib", "Seaborn"],
+    live: "https://github.com/yashshelke9129-droid/IPL_Legends/blob/78354700a673d39abcad98c196e5327ae00ce96d/IPL_Legends_Analytics.ipynb",
+    source: "https://github.com/yashshelke9129-droid/IPL_Legends"
   }
 ];
 
-const filters = ["All", "Full Stack", "Machine Learning", "Data Analytics", "Sports Analytics"];
+const categories = ["All", "Full Stack", "Machine Learning", "Data Analytics", "Sports Analytics"];
 
 export default function Projects() {
-  const [activeFilter, setActiveFilter] = useState("All");
-  const [searchQuery, setSearchQuery] = useState("");
+  const [category, setCategory] = useState("All");
+  const [query, setQuery] = useState("");
 
-  const visibleProjects = useMemo(() => {
-    const query = searchQuery.trim().toLowerCase();
-    return dataProjects.filter((project) => {
-      const matchesCategory = activeFilter === "All" || project.category === activeFilter;
-      const searchable = [project.title, project.type, project.description, project.category, ...project.tech].join(" ").toLowerCase();
-      return matchesCategory && (!query || searchable.includes(query));
+  const filtered = useMemo(() => {
+    const search = query.trim().toLowerCase();
+    return projects.filter((project) => {
+      const categoryMatch = category === "All" || project.category === category;
+      const text = [project.title, project.type, project.description, ...project.tools].join(" ").toLowerCase();
+      return categoryMatch && (!search || text.includes(search));
     });
-  }, [activeFilter, searchQuery]);
+  }, [category, query]);
 
   return (
     <>
       <Navbar />
-      <div className="mesh-bg" aria-hidden="true" />
-      <main className="projects-page">
-        <section className="projects-intro">
-          <p className="section-eyebrow">PORTFOLIO / SELECTED WORK</p>
-          <h1>Projects that connect<br /><span className="gradient-text">data with decisions.</span></h1>
-          <p>Explore analytics dashboards, machine learning workflows and full-stack data applications. Each project links to its live experience or working repository.</p>
-          <div className="projects-intro-meta">
-            <span><strong>08</strong> projects</span>
-            <span><strong>04</strong> focus areas</span>
-            <span>Built with Python and modern data tools</span>
-          </div>
-        </section>
+      <main className="inner-page content-width">
+        <header className="page-heading">
+          <p className="eyebrow">PROJECTS</p>
+          <h1>Things I&apos;ve worked on.</h1>
+          <p>Some are data analyses; others grew into full applications. I&apos;ve included the live project or notebook and the source repository for each one.</p>
+        </header>
 
-        <section className="projects-controls" aria-label="Project filters">
-          <div className="project-search">
-            <span aria-hidden="true">⌕</span>
+        <section className="project-toolbar">
+          <label className="project-search">
+            <span>Search</span>
             <input
               type="search"
-              value={searchQuery}
-              onChange={(event) => setSearchQuery(event.target.value)}
-              placeholder="Search projects, tools or topics..."
+              value={query}
+              onChange={(event) => setQuery(event.target.value)}
+              placeholder="Try Python, cricket, forecasting..."
               aria-label="Search projects"
             />
-            {searchQuery && <button type="button" onClick={() => setSearchQuery("")} aria-label="Clear search">×</button>}
-          </div>
-          <div className="filter-row" role="group" aria-label="Filter by project category">
-            {filters.map((filter) => (
+          </label>
+          <div className="filter-row" aria-label="Filter projects">
+            {categories.map((item) => (
               <button
                 type="button"
-                key={filter}
-                onClick={() => setActiveFilter(filter)}
-                className={"filter-chip" + (activeFilter === filter ? " active" : "")}
-                aria-pressed={activeFilter === filter}
+                key={item}
+                className={category === item ? "filter-button selected" : "filter-button"}
+                onClick={() => setCategory(item)}
+                aria-pressed={category === item}
               >
-                {filter}
+                {item}
               </button>
             ))}
           </div>
         </section>
 
-        <div className="projects-results-line">
-          <span>{visibleProjects.length} PROJECT{visibleProjects.length === 1 ? "" : "S"} FOUND</span>
-          <span>SELECT A PROJECT TO EXPLORE ↗</span>
+        <div className="results-count">
+          Showing {filtered.length} of {projects.length} projects
         </div>
 
-        {visibleProjects.length > 0 ? (
-          <div className="projects-grid">
-            {visibleProjects.map((project, index) => (
-              <motion.article
-                key={project.title}
-                className="project-detail-card"
-                initial={{ opacity: 0, y: 18 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.12 }}
-                transition={{ duration: 0.35, delay: Math.min(index * 0.04, 0.2) }}
-              >
-                {project.image ? (
-                  <div className="project-detail-image"><img src={project.image} alt={project.title + " project preview"} loading="lazy" /></div>
-                ) : (
-                  <div className={"project-detail-art project-detail-art-" + project.visual}>
-                    <span className="project-art-label">{project.category.toUpperCase()} / PROJECT</span>
-                    <strong>{project.title}</strong>
-                    <span className="project-art-lines"><i /><i /><i /><i /></span>
-                  </div>
-                )}
-                <div className="project-detail-body">
-                  <div className="project-detail-meta">
-                    <span>{project.category}</span>
-                    <span>{String(index + 1).padStart(2, "0")}</span>
-                  </div>
-                  <p className="project-detail-type">{project.type}</p>
+        {filtered.length ? (
+          <section className="project-list">
+            {filtered.map((project, index) => (
+              <article className="project-row" key={project.title}>
+                <div className="project-preview">
+                  {project.image ? (
+                    <img src={project.image} alt={project.title + " preview"} loading="lazy" />
+                  ) : (
+                    <div className="project-initials" aria-label={project.title}>
+                      <span>{String(index + 1).padStart(2, "0")}</span>
+                      <strong>{project.title}</strong>
+                    </div>
+                  )}
+                </div>
+                <div className="project-info">
+                  <p className="project-type">{project.category} · {project.type}</p>
                   <h2>{project.title}</h2>
-                  <p className="project-detail-description">{project.description}</p>
-                  <div className="project-detail-tags">
-                    {project.tech.map((item) => <span key={item}>{item}</span>)}
+                  <p className="project-description">{project.description}</p>
+                  <div className="plain-tags">
+                    {project.tools.map((tool) => <span key={tool}>{tool}</span>)}
                   </div>
-                  <div className="project-detail-actions">
-                    <a href={project.liveUrl} target="_blank" rel="noreferrer" className="primary-button">{project.liveLabel} ↗</a>
-                    <a href={project.repoUrl} target="_blank" rel="noreferrer" className="secondary-button">Source code ↗</a>
+                  <div className="project-actions">
+                    <a href={project.live} target="_blank" rel="noreferrer">View project ↗</a>
+                    <a href={project.source} target="_blank" rel="noreferrer">Source code ↗</a>
                   </div>
                 </div>
-              </motion.article>
+              </article>
             ))}
-          </div>
+          </section>
         ) : (
-          <div className="projects-empty">
-            <h2>No matching projects</h2>
-            <p>Try another keyword or reset the selected category.</p>
-            <button type="button" onClick={() => { setSearchQuery(""); setActiveFilter("All"); }} className="secondary-button">Clear filters</button>
+          <div className="empty-results">
+            <h2>No projects match that search.</h2>
+            <p>Try a different keyword or clear the category filter.</p>
+            <button type="button" className="text-action" onClick={() => { setQuery(""); setCategory("All"); }}>Clear filters</button>
           </div>
         )}
       </main>

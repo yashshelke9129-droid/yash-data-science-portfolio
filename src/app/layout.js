@@ -3,37 +3,21 @@ import "./globals.css";
 export const metadata = {
   metadataBase: new URL("https://yashshelke.vercel.app"),
   title: {
-    default: "Yash Shelke | Data Science & Analytics Portfolio",
+    default: "Yash Shelke — Data Science Portfolio",
     template: "%s | Yash Shelke"
   },
   description:
-    "Portfolio of Yash Harish Shelke — TY B.Sc. Computer Science student building data science, machine learning and analytics projects with Python, SQL and modern web technologies.",
+    "I'm Yash Shelke, a Computer Science student in Mumbai interested in Data Science, Machine Learning and building applications around data. Explore my projects, resume and certificates.",
   applicationName: "Yash Shelke Portfolio",
-  keywords: [
-    "Yash Shelke",
-    "Data Science",
-    "Machine Learning",
-    "Data Analytics",
-    "Python",
-    "SQL",
-    "Mumbai"
-  ],
+  keywords: ["Yash Shelke", "Data Science", "Machine Learning", "Data Analytics", "Python", "SQL", "Mumbai"],
   openGraph: {
-    title: "Yash Shelke | Data Science & Analytics Portfolio",
-    description: "Explore data science projects, analytics dashboards, machine learning work and professional credentials.",
+    title: "Yash Shelke — Data Science Portfolio",
+    description: "Projects and learning in Data Science, Machine Learning and analytics.",
     url: "https://yashshelke.vercel.app",
     siteName: "Yash Shelke Portfolio",
     type: "website"
   },
-  twitter: {
-    card: "summary",
-    title: "Yash Shelke | Data Science & Analytics Portfolio",
-    description: "Data Science, Machine Learning and analytics projects."
-  },
-  robots: {
-    index: true,
-    follow: true
-  }
+  robots: { index: true, follow: true }
 };
 
 export default function RootLayout({ children }) {

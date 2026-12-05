@@ -1,101 +1,97 @@
-"use client";
-
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { motion } from "framer-motion";
 
 const skillGroups = [
   {
-    title: "Programming & data",
-    description: "Working with data from ingestion to analysis.",
-    items: ["Python", "SQL", "Pandas", "NumPy", "Statistics", "Data Cleaning", "EDA"]
+    title: "Data work",
+    description: "Preparing and exploring datasets, then communicating what they show.",
+    skills: ["Python", "SQL", "Pandas", "NumPy", "Statistics", "EDA", "Data Visualization"]
   },
   {
     title: "Machine learning",
-    description: "Building and evaluating predictive workflows.",
-    items: ["Scikit-learn", "Regression", "Classification", "Feature Engineering", "Model Evaluation"]
+    description: "Experimenting with predictive models and evaluating their results.",
+    skills: ["Scikit-learn", "Classification", "Regression", "Feature Engineering", "Model Evaluation"]
   },
   {
-    title: "Data products",
-    description: "Turning analytical workflows into usable applications.",
-    items: ["FastAPI", "PostgreSQL", "Next.js", "React", "Streamlit", "Git & GitHub"]
+    title: "Application development",
+    description: "Building interfaces and APIs around data and model workflows.",
+    skills: ["FastAPI", "PostgreSQL", "Next.js", "React", "Streamlit", "Git"]
   }
 ];
 
-export default function AboutSection() {
+export default function About() {
   return (
     <>
       <Navbar />
-      <div className="mesh-bg" aria-hidden="true" />
-      <main className="about-page">
-        <section className="about-hero">
-          <p className="section-eyebrow">ABOUT / THE PERSON BEHIND THE PROJECTS</p>
-          <h1>Curiosity first.<br /><span className="gradient-text">Evidence always.</span></h1>
+      <main className="inner-page content-width">
+        <header className="page-heading">
+          <p className="eyebrow">ABOUT ME</p>
+          <h1>A little about me.</h1>
           <p>
-            I&apos;m Yash Harish Shelke, a TY B.Sc. Computer Science student at
-            K. V. Pendharkar College, University of Mumbai. I&apos;m focused on
-            Data Science, Machine Learning and building practical applications
-            around data.
+            I&apos;m Yash Harish Shelke, a third-year B.Sc. Computer Science
+            student at K. V. Pendharkar College, University of Mumbai.
+            My main interests are Data Science, Machine Learning and
+            building useful applications around data.
           </p>
-          <div className="about-facts">
-            <div><span>EDUCATION</span><strong>B.Sc. Computer Science</strong></div>
-            <div><span>COLLEGE</span><strong>K. V. Pendharkar College</strong></div>
-            <div><span>LOCATION</span><strong>Mumbai, Maharashtra</strong></div>
-          </div>
-        </section>
+        </header>
 
-        <section className="about-story-grid">
-          <motion.article className="about-story-card" initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
-            <p className="section-eyebrow">MY APPROACH</p>
-            <h2>Understand the problem before choosing the model.</h2>
+        <section className="about-layout">
+          <div className="about-story">
+            <h2>Why data science?</h2>
             <p>
-              I like starting with the question a project needs to answer.
-              From there, I explore the data, check its quality, build a
-              reproducible workflow and evaluate whether the results are useful.
+              I enjoy the process of taking a question, finding the data
+              that can help answer it, and working through the details.
+              That usually means cleaning data, exploring it, testing an
+              approach and checking whether the result makes sense.
             </p>
             <p>
-              I also enjoy bringing the work beyond a notebook by connecting
-              Python workflows with APIs, databases and interactive interfaces.
+              My projects have given me a chance to work with different
+              kinds of data, from cricket scorecards to logistics records
+              and public indicators. I&apos;ve also been learning how to
+              take analysis beyond a notebook by building APIs, databases
+              and web interfaces.
             </p>
-          </motion.article>
-          <motion.article className="about-education-card" initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }}>
-            <p className="section-eyebrow">EDUCATION</p>
-            <div className="education-mark">B.Sc.</div>
-            <h2>Computer Science</h2>
+            <p>
+              I&apos;m still learning, and I prefer to show that learning
+              through projects I can explain, test and improve.
+            </p>
+          </div>
+
+          <aside className="education-note">
+            <p className="eyebrow">EDUCATION</p>
+            <h2>B.Sc. Computer Science</h2>
             <p>K. V. Pendharkar College</p>
-            <p>University of Mumbai · 2024–2027</p>
-            <span className="education-current">THIRD YEAR / TYBSc</span>
-          </motion.article>
+            <p>University of Mumbai</p>
+            <p className="education-dates">2024 – 2027 · Third Year</p>
+          </aside>
         </section>
 
-        <section className="about-skills-section">
-          <div className="section-heading">
+        <section className="skills-section">
+          <div className="section-title-row">
             <div>
-              <p className="section-eyebrow">CAPABILITIES / TOOLKIT</p>
-              <h2>Skills I&apos;m developing and applying.</h2>
+              <p className="eyebrow">TOOLS & TECHNOLOGIES</p>
+              <h2>What I&apos;ve been working with</h2>
             </div>
-            <p className="section-note">A practical toolkit shaped through coursework, certifications and project work.</p>
           </div>
-          <div className="about-skills-grid">
-            {skillGroups.map((group, index) => (
-              <article className="about-skill-card" key={group.title}>
-                <span className="focus-number">0{index + 1}</span>
+          <div className="skills-grid">
+            {skillGroups.map((group) => (
+              <article className="skill-group" key={group.title}>
                 <h3>{group.title}</h3>
                 <p>{group.description}</p>
-                <div className="project-detail-tags">
-                  {group.items.map((item) => <span key={item}>{item}</span>)}
+                <div className="plain-tags">
+                  {group.skills.map((skill) => <span key={skill}>{skill}</span>)}
                 </div>
               </article>
             ))}
           </div>
         </section>
 
-        <section className="about-bottom">
+        <section className="about-next">
           <div>
-            <p className="section-eyebrow">CURRENT DIRECTION</p>
-            <h2>Learning by building, improving with every iteration.</h2>
+            <p className="eyebrow">NEXT</p>
+            <h2>See what I&apos;ve been building.</h2>
           </div>
-          <a href="https://github.com/yashshelke9129-droid" target="_blank" rel="noreferrer" className="primary-button">Explore my GitHub ↗</a>
+          <a href="/projects" className="text-action">Browse projects ↗</a>
         </section>
       </main>
       <Footer />
