@@ -4,6 +4,7 @@ import { useMemo, useState } from "react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { motion } from "framer-motion";
+import Link from "next/link";
 
 const dataProjects = [
   {
@@ -16,7 +17,8 @@ const dataProjects = [
     tech: ["Python", "FastAPI", "PostgreSQL", "Next.js", "React", "TypeScript", "Cricsheet"],
     liveUrl: "https://hitman-360-plum.vercel.app/",
     repoUrl: "https://github.com/yashshelke9129-droid/HITMAN360",
-    liveLabel: "Live dashboard"
+    liveLabel: "Live dashboard",
+    caseStudyUrl: "/case-studies#hitman-360"
   },
   {
     title: "LogiShield",
@@ -28,7 +30,8 @@ const dataProjects = [
     tech: ["Python", "FastAPI", "PostgreSQL", "Next.js", "Machine Learning"],
     liveUrl: "https://logishield-eta.vercel.app/",
     repoUrl: "https://github.com/yashshelke9129-droid/Logishield",
-    liveLabel: "Live application"
+    liveLabel: "Live application",
+    caseStudyUrl: "/case-studies#logishield"
   },
   {
     title: "Digital India Dashboard",
@@ -205,6 +208,7 @@ export default function Projects() {
                   <div className="project-detail-actions">
                     <a href={project.liveUrl} target="_blank" rel="noreferrer" className="primary-button">{project.liveLabel} ↗</a>
                     <a href={project.repoUrl} target="_blank" rel="noreferrer" className="secondary-button">Source code ↗</a>
+                    {project.caseStudyUrl && <Link href={project.caseStudyUrl} className="secondary-button">Technical case study ↗</Link>}
                   </div>
                 </div>
               </motion.article>
