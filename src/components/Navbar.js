@@ -14,38 +14,18 @@ const links = [
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
-  const [scrollProgress, setScrollProgress] = useState(0);
   const pathname = usePathname();
 
-  useEffect(() => {
-    setIsOpen(false);
-  }, [pathname]);
-
-  useEffect(() => {
-    const updateProgress = () => {
-      const scrollable = document.documentElement.scrollHeight - window.innerHeight;
-      const progress = scrollable > 0 ? (window.scrollY / scrollable) * 100 : 0;
-      setScrollProgress(Math.min(100, Math.max(0, progress)));
-    };
-
-    updateProgress();
-    window.addEventListener("scroll", updateProgress, { passive: true });
-    window.addEventListener("resize", updateProgress);
-    return () => {
-      window.removeEventListener("scroll", updateProgress);
-      window.removeEventListener("resize", updateProgress);
-    };
-  }, []);
+  useEffect(() => setIsOpen(false), [pathname]);
 
   const isActive = (href) => href === "/" ? pathname === "/" : pathname.startsWith(href);
 
   return (
     <header className="site-header">
-      <div className="nav-progress" style={{ width: scrollProgress + "%" }} />
       <nav className="nav-shell" aria-label="Main navigation">
         <Link href="/" className="brand-mark" aria-label="Yash Shelke home">
           <span className="brand-symbol">YS</span>
-          <span className="brand-name">YASH<span>/</span>DATA</span>
+          <span className="brand-name">YASH SHELKE<span className="brand-dot">.</span></span>
         </Link>
 
         <div className="desktop-nav">
@@ -62,8 +42,8 @@ export default function Navbar() {
         </div>
 
         <div className="nav-actions">
-          <a className="nav-social" href="https://github.com/yashshelke9129-droid" target="_blank" rel="noreferrer">GitHub ↗</a>
-          <Link href="/contact" className="nav-contact">Let&apos;s talk <span>↗</span></Link>
+          <a className="nav-social" href="https://github.com/yashshelke9129-droid" target="_blank" rel="noreferrer">GitHub</a>
+          <Link href="/contact" className="nav-contact">Contact <span aria-hidden="true">↗</span></Link>
           <button
             type="button"
             className="mobile-menu-button"
@@ -85,10 +65,10 @@ export default function Navbar() {
               aria-current={isActive(link.href) ? "page" : undefined}
               className={"mobile-nav-link" + (isActive(link.href) ? " active" : "")}
             >
-              {link.name}<span>↗</span>
+              {link.name}<span aria-hidden="true">↗</span>
             </Link>
           ))}
-          <Link href="/contact" className="mobile-nav-contact">Contact me ↗</Link>
+          <Link href="/contact" className="mobile-nav-contact">Contact me <span>↗</span></Link>
         </div>
       )}
     </header>

@@ -1,37 +1,27 @@
-"use client";
-
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { motion } from "framer-motion";
 
 export default function Resume() {
   return (
     <>
       <Navbar />
-      <div className="mesh-bg" aria-hidden="true" />
-      <main className="resume-page">
-        <section className="resume-heading">
-          <p className="section-eyebrow">CAREER PROFILE / DOCUMENT</p>
-          <h1>My <span className="gradient-text">Resume.</span></h1>
-          <p>A one-page overview of my education, technical skills, projects and certifications.</p>
+      <main className="inner-page page-container resume-page">
+        <header className="inner-hero resume-hero">
+          <p className="section-kicker">CAREER / RÉSUMÉ</p>
+          <h1>Experience, skills<br /><em>and education.</em></h1>
+          <p className="inner-lede">A concise overview of my education, technical toolkit, projects and certifications.</p>
           <div className="resume-actions">
-            <a href="/resume.pdf" download="Yash_Harish_Shelke_Resume.pdf" className="primary-button">Download PDF ↓</a>
-            <a href="/resume.pdf" target="_blank" rel="noreferrer" className="secondary-button">Open in new tab ↗</a>
+            <a href="/resume.pdf" download="Yash_Harish_Shelke_Resume.pdf" className="button button-primary">Download résumé <span>↓</span></a>
+            <a href="/resume.pdf" target="_blank" rel="noreferrer" className="button button-outline">Open PDF <span>↗</span></a>
           </div>
+        </header>
+        <section className="resume-preview" aria-label="Resume PDF preview">
+          <div className="resume-preview-header">
+            <span>YASH HARISH SHELKE — RÉSUMÉ</span>
+            <span>PDF DOCUMENT</span>
+          </div>
+          <iframe src="/resume.pdf#view=FitH" title="Yash Harish Shelke résumé preview" />
         </section>
-        <motion.section
-          className="resume-preview"
-          initial={{ opacity: 0, y: 18 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.45 }}
-          aria-label="Resume PDF preview"
-        >
-          <div className="resume-preview-bar">
-            <span>YASH_HARISH_SHELKE_RESUME.PDF</span>
-            <span>1 PAGE · PDF</span>
-          </div>
-          <iframe src="/resume.pdf#view=FitH" title="Yash Harish Shelke resume preview" />
-        </motion.section>
       </main>
       <Footer />
     </>

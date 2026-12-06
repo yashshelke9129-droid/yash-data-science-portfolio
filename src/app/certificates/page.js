@@ -1,160 +1,82 @@
-"use client";
-
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
-import { motion } from "framer-motion";
 
-const credentialRegistry = [
+const credentials = [
   {
-    title: "Intro to Data Science",
+    name: "Associate Data Scientist",
+    issuer: "DataCamp",
+    description: "A professional certification covering data preparation, statistical thinking, data visualization and machine learning fundamentals.",
+    file: "/certificates/DS-DataCamp.pdf"
+  },
+  {
+    name: "Data Science Internship",
+    issuer: "CodeAlpha",
+    description: "Certificate of completion for the Data Science internship programme.",
+    file: "/certificates/internship.pdf"
+  },
+  {
+    name: "Data Visualisation: Empowering Business with Effective Insights",
+    issuer: "Tata Group × Forage",
+    description: "Job simulation focused on business scenarios, effective visualizations, dashboard communication and business insights.",
+    file: "/certificates/Tata-DV.pdf"
+  },
+  {
+    name: "GenAI Powered Data Analytics Job Simulation",
+    issuer: "Tata Group × Forage",
+    description: "Job simulation covering exploratory analysis, risk profiling, AI-supported prediction and data storytelling.",
+    file: "/certificates/Tata-GenAI.pdf"
+  },
+  {
+    name: "IBM Data Science 101",
+    issuer: "IBM Developer Skills Network",
+    description: "Foundational learning in data science methodologies, data analysis, visualization and machine learning concepts.",
+    file: "/certificates/IBM-DS101.pdf"
+  },
+  {
+    name: "Python 101 for Data Science",
+    issuer: "IBM Developer Skills Network",
+    description: "Python fundamentals for data science, including programming structures and working with data.",
+    file: "/certificates/IBM-DS-for-Python.pdf"
+  },
+  {
+    name: "R for Data Science",
+    issuer: "IBM Developer Skills Network",
+    description: "Using R for statistical analysis, data visualization and exploratory data analysis.",
+    file: "/certificates/IBM-DS-for-R.pdf"
+  },
+  {
+    name: "Introduction to Data Science",
     issuer: "Foundational Analytics Matrix",
-    scope:
-      "Core exploration tracking, programmatic extraction syntax, feature matrices logic, and foundational distribution distributions analytics.",
-    icon: "📊",
-    pdfPath: "/certificates/intro-to-ds.pdf",
-  },
-
-  {
-    title: "Data Science Internship",
-    issuer: "CodeAlpha Virtual Deployment Program",
-    scope:
-      "Engineered production predictive layers, completed exploratory notebook documentation, and managed end-to-end data pipelines.",
-    icon: "🔬",
-    pdfPath: "/certificates/internship.pdf",
-  },
-
-  {
-    title: "Data Visualisation: Empowering Business with Effective Insights",
-    issuer: "Tata Group × Forage",
-    scope:
-      "Completed Tata Group's Data Visualisation Job Simulation. Developed practical skills in framing business scenarios, selecting effective visualizations, creating impactful dashboards, and communicating business insights for executive decision-making.",
-    icon: "📊",
-    pdfPath: "/certificates/Tata-DV.pdf",
-  },
-
-  {
-    title: "GenAI Powered Data Analytics Job Simulation",
-    issuer: "Tata Group × Forage",
-    scope:
-      "Completed Tata Group's GenAI Powered Data Analytics Job Simulation. Performed exploratory data analysis, risk profiling, AI-powered delinquency prediction, business reporting, data storytelling, and implemented an AI-driven collections strategy using real-world business scenarios.",
-    icon: "🤖",
-    pdfPath: "/certificates/Tata-GenAI.pdf",
-  },
-
-  {
-    title: "IBM Data Science 101",
-    issuer: "IBM Developer Skills Network & Cognitive Class",
-    scope:
-      "Successfully completed IBM Data Science 101 (DS0101EN), gaining foundational knowledge in data science methodologies, data analysis, machine learning concepts, data visualization, and real-world applications of data-driven decision making.",
-    icon: "🏆",
-    pdfPath: "/certificates/IBM-DS101.pdf",
-  },
-
-  {
-    title: "Python 101 for Data Science",
-    issuer: "IBM Developer Skills Network & Cognitive Class",
-    scope:
-      "Built strong foundations in Python programming including data structures, loops, functions, conditionals, file handling, and practical applications for data science and analytics.",
-    icon: "🐍",
-    pdfPath: "/certificates/IBM-DS-for-Python.pdf",
-  },
-
-  {
-    title: "SQL and Relational Databases 101",
-    issuer: "IBM Developer Skills Network & Cognitive Class",
-    scope:
-      "Successfully completed SQL and Relational Databases 101 (DB0101EN), gaining practical knowledge of relational database concepts, ER modeling, primary and foreign keys, normalization, SQL queries, joins, constraints, database design principles, and hands-on database management skills.",
-    icon: "🗄️",
-    pdfPath: "/certificates/SQL-101.pdf",
-  },
-
-  {
-    title: "R for Data Science",
-    issuer: "IBM Developer Skills Network & Cognitive Class",
-    scope:
-      "Learned R programming for statistical analysis, data visualization, exploratory data analysis, and modern data science workflows used in real-world analytical projects.",
-    icon: "📈",
-    pdfPath: "/certificates/IBM-DS-for-R.pdf",
-  },
-
-  {
-    title: "Getting Started with Data",
-    issuer: "IBM SkillsBuild",
-    scope:
-      "Completed IBM SkillsBuild's Getting Started with Data program, covering foundational data concepts, data literacy, data-driven decision making, and introductory analytics skills essential for modern data science workflows.",
-    icon: "📚",
-    pdfPath: "/certificates/IBM-SkillsBuild-Data.pdf",
-  },
-
-  {
-    title: "Associate Data Scientist",
-    issuer: "DataCamp Certification Program",
-    scope:
-      "Certified as an Associate Data Scientist by DataCamp, demonstrating proficiency in data cleaning, statistical analysis, machine learning fundamentals, visualization, and business-focused data problem solving.",
-    icon: "🚀",
-    pdfPath: "/certificates/DS-DataCamp.pdf",
-  },
+    description: "Foundational introduction to data science concepts and analytical workflows.",
+    file: "/certificates/intro-to-ds.pdf"
+  }
 ];
 
 export default function Certificates() {
   return (
     <>
       <Navbar />
+      <main className="inner-page page-container certificates-page">
+        <header className="inner-hero">
+          <p className="section-kicker">LEARNING / CREDENTIALS</p>
+          <h1>Proof of learning.<br /><em>Room to grow.</em></h1>
+          <p className="inner-lede">Courses, certifications and job simulations related to data science, programming and analytics.</p>
+          <div className="projects-summary"><strong>08</strong><span>Available credentials</span></div>
+        </header>
 
-      <div className="mesh-bg"></div>
-
-      <main className="min-h-screen pt-32 pb-20 px-6 max-w-7xl mx-auto matrix-grid text-white">
-        <div className="mb-16 text-center md:text-left">
-          <p className="text-cyan-400 font-mono text-sm uppercase tracking-widest mb-3">
-            Verified Competence
-          </p>
-
-          <h1 className="text-4xl md:text-5xl font-black tracking-tight">
-            Industry & Research Credentials
-          </h1>
-        </div>
-
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {credentialRegistry.map((cert, idx) => (
-            <motion.div
-              key={cert.title}
-              initial={{ opacity: 0, y: 35 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{
-                delay: idx * 0.15,
-                duration: 0.5,
-              }}
-              className="premium-glass rounded-2xl p-8 flex flex-col justify-between glow-card relative overflow-hidden"
-            >
-              <div>
-                <div className="text-4xl mb-6 bg-slate-900 w-14 h-14 flex items-center justify-center rounded-xl border border-slate-800">
-                  {cert.icon}
-                </div>
-
-                <h2 className="text-2xl font-bold text-white mb-1 tracking-tight">
-                  {cert.title}
-                </h2>
-
-                <p className="text-xs font-mono text-cyan-400 uppercase tracking-wider mb-4">
-                  {cert.issuer}
-                </p>
-
-                <p className="text-slate-400 text-sm leading-relaxed mb-8">
-                  {cert.scope}
-                </p>
+        <section className="credential-list">
+          {credentials.map((credential, index) => (
+            <article className="credential-row" key={credential.name}>
+              <span className="credential-index">{String(index + 1).padStart(2, "0")}</span>
+              <div className="credential-copy">
+                <h2>{credential.name}</h2>
+                <p className="credential-issuer">{credential.issuer}</p>
+                <p className="credential-description">{credential.description}</p>
               </div>
-
-              <a
-                href={cert.pdfPath}
-                target="_blank"
-                rel="noreferrer"
-                className="w-full text-center block bg-slate-900 hover:bg-white text-white hover:text-[#020208] text-xs font-mono font-bold py-3.5 rounded-xl transition-all border border-slate-800 hover:border-white tracking-widest uppercase"
-              >
-                Verify Secure Credential
-              </a>
-            </motion.div>
+              <a href={credential.file} target="_blank" rel="noreferrer" className="credential-link">View certificate <span>↗</span></a>
+            </article>
           ))}
-        </div>
+        </section>
       </main>
       <Footer />
     </>
