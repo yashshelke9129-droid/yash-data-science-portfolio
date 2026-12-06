@@ -71,11 +71,11 @@ export default function ContactSection() {
           <div className="lg:col-span-5 space-y-8">
             <div>
               <p className="text-cyan-400 font-mono text-sm mb-3">
-                CONTACT_PROTOCOL
+                CONTACT
               </p>
 
               <h2 className="text-4xl md:text-5xl font-black text-white">
-                // Connect Matrix
+                Let’s connect
               </h2>
 
               <p className="mt-4 text-slate-400 leading-relaxed">
@@ -171,7 +171,7 @@ export default function ContactSection() {
 
             <div className="mb-8">
               <p className="text-cyan-400 font-mono text-xs uppercase tracking-widest mb-2">
-                Secure Communication Channel
+                CONTACT FORM
               </p>
 
               <h3 className="text-2xl font-bold text-white">
@@ -180,7 +180,7 @@ export default function ContactSection() {
 
               <p className="text-sm text-slate-500 mt-2">
                 Fill in the details below and your message will be
-                securely transmitted.
+                sent through this contact form.
               </p>
             </div>
 
@@ -197,7 +197,7 @@ export default function ContactSection() {
                     htmlFor="name"
                     className="block text-xs font-mono text-slate-500 mb-2 uppercase"
                   >
-                    User Identity
+                    Your name
                   </label>
 
                   <input
@@ -216,7 +216,7 @@ export default function ContactSection() {
                     htmlFor="email"
                     className="block text-xs font-mono text-slate-500 mb-2 uppercase"
                   >
-                    Return Mail
+                    Email address
                   </label>
 
                   <input
@@ -238,7 +238,7 @@ export default function ContactSection() {
                   htmlFor="subject"
                   className="block text-xs font-mono text-slate-500 mb-2 uppercase"
                 >
-                  Subject Parameter
+                  Subject
                 </label>
 
                 <input
@@ -257,7 +257,7 @@ export default function ContactSection() {
                   htmlFor="message"
                   className="block text-xs font-mono text-slate-500 mb-2 uppercase"
                 >
-                  Payload Specifications
+                  Message
                 </label>
 
                 <textarea
@@ -277,13 +277,15 @@ export default function ContactSection() {
                 className="w-full py-4 rounded-xl font-bold uppercase tracking-wide bg-gradient-to-r from-cyan-600 to-blue-700 text-white hover:from-cyan-500 hover:to-blue-600 transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 {loading
-                  ? "Transmitting..."
-                  : "Transmit Secure Payload"}
+                  ? "Sending message..."
+                  : "Send message"}
               </button>
 
               {/* Status */}
               {status && (
                 <div
+                  role="status"
+                  aria-live="polite"
                   className={`p-4 rounded-xl border text-center font-medium ${
                     status.includes("successfully")
                       ? "border-cyan-500/30 bg-cyan-500/10 text-cyan-400"
