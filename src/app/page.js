@@ -6,8 +6,17 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 
 const skills = [
-  "Python", "SQL", "Pandas", "NumPy", "Scikit-learn",
-  "Matplotlib", "Seaborn", "FastAPI", "PostgreSQL", "Next.js"
+  "Python",
+  "SQL",
+  "Pandas",
+  "NumPy",
+  "Scikit-learn",
+  "Statistics",
+  "Matplotlib",
+  "Seaborn",
+  "FastAPI",
+  "PostgreSQL",
+  "Next.js"
 ];
 
 const featuredProjects = [
@@ -16,10 +25,11 @@ const featuredProjects = [
     title: "HITMAN 360",
     category: "Cricket analytics · Career intelligence",
     description:
-      "An interactive career intelligence platform built around historical cricket data. Explore batting performance, yearly trends, competitions, standout innings and match history.",
+      "A data product that transforms Cricsheet ball-by-ball records into searchable career, format, competition and innings-level analysis.",
     stack: ["Python", "FastAPI", "PostgreSQL", "Next.js"],
     url: "https://hitman-360-plum.vercel.app/",
     repo: "https://github.com/yashshelke9129-droid/HITMAN360",
+    caseStudy: "/case-studies#hitman-360",
     visual: "hitman"
   },
   {
@@ -27,10 +37,11 @@ const featuredProjects = [
     title: "LogiShield",
     category: "Predictive analytics · Supply chain",
     description:
-      "A logistics intelligence system combining shipment-risk prediction, demand forecasting, route analysis, disruption monitoring and recovery planning.",
+      "A logistics decision-support platform for shipment risk, disruption monitoring, demand forecasting, route analysis and scenario planning.",
     stack: ["Python", "FastAPI", "PostgreSQL", "Machine Learning"],
     url: "https://logishield-eta.vercel.app/",
     repo: "https://github.com/yashshelke9129-droid/Logishield",
+    caseStudy: "/case-studies#logishield",
     visual: "logishield"
   }
 ];
@@ -39,17 +50,17 @@ const focusAreas = [
   {
     number: "01",
     title: "Data analysis",
-    text: "Cleaning, exploring and understanding datasets before turning them into clear findings."
+    text: "Inspect data quality, explore distributions and relationships, and translate patterns into defensible findings."
   },
   {
     number: "02",
-    title: "Machine learning",
-    text: "Building and evaluating predictive workflows for classification, regression and forecasting."
+    title: "Predictive modelling",
+    text: "Build classification, regression and forecasting workflows, then evaluate their performance and limitations."
   },
   {
     number: "03",
-    title: "Data products",
-    text: "Connecting models, APIs, databases and interfaces to make analytical work usable."
+    title: "Data applications",
+    text: "Connect analytical workflows to APIs, databases and interfaces so results can be explored and used."
   }
 ];
 
@@ -70,20 +81,22 @@ export default function Home() {
             >
               <div className="eyebrow">
                 <span className="status-dot" />
-                DATA SCIENCE & ANALYTICS · MUMBAI, INDIA
+                DATA SCIENCE · APPLIED ANALYTICS · MUMBAI
               </div>
 
-              <p className="hero-kicker">Hello, I&apos;m Yash Shelke</p>
+              <p className="hero-kicker">Yash Harish Shelke</p>
               <h1 className="hero-title">
-                I turn <span className="gradient-text">data</span> into
-                <br className="hidden md:block" /> useful decisions.
+                I build data products
+                <br className="hidden md:block" />
+                grounded in <span className="gradient-text">evidence.</span>
               </h1>
 
               <p className="hero-description">
-                I&apos;m a TY B.Sc. Computer Science student interested in
-                Data Science, Machine Learning and analytics engineering.
-                I enjoy taking a problem from raw data and experiments to
-                a working application people can explore.
+                I&apos;m a third-year B.Sc. Computer Science student at K. V.
+                Pendharkar College, University of Mumbai. I work across data
+                analysis, machine learning and application development — from
+                understanding a dataset to making the result useful in a
+                working product.
               </p>
 
               <div className="hero-actions">
@@ -110,62 +123,67 @@ export default function Home() {
             >
               <div className="profile-panel">
                 <div className="profile-panel-top">
-                  <span>PROFILE / 001</span>
-                  <span className="profile-online"><span className="status-dot" /> BUILDING</span>
+                  <span>PROFILE</span>
+                  <span className="profile-online">COMPUTER SCIENCE</span>
                 </div>
                 <div className="profile-photo-wrap">
                   <div className="profile-orbit profile-orbit-one" />
                   <div className="profile-orbit profile-orbit-two" />
-                  <img src="/profile.jpeg" alt="Portrait of Yash Shelke" className="profile-photo" />
+                  <img
+                    src="/profile.jpeg"
+                    alt="Portrait of Yash Harish Shelke"
+                    className="profile-photo"
+                  />
                 </div>
                 <div className="profile-panel-bottom">
                   <div>
                     <h2>Yash Harish Shelke</h2>
-                    <p>Computer Science · Data Science</p>
+                    <p>Data Science · Machine Learning · Analytics</p>
                   </div>
                   <span className="profile-monogram">YS</span>
                 </div>
               </div>
 
-              <div className="code-panel">
-                <div className="code-panel-head">
-                  <span className="code-dots"><i /><i /><i /></span>
-                  <span>analysis.py</span>
-                  <span>PY</span>
+              <div className="proof-panel">
+                <p className="proof-panel-label">HOW I APPROACH A PROBLEM</p>
+                <div className="proof-flow">
+                  <span>Source</span>
+                  <i>→</i>
+                  <span>Explore</span>
+                  <i>→</i>
+                  <span>Evaluate</span>
+                  <i>→</i>
+                  <span>Deliver</span>
                 </div>
-                <div className="code-lines">
-                  <p><span className="code-muted">01</span> <span className="code-purple">import</span> pandas <span className="code-purple">as</span> pd</p>
-                  <p><span className="code-muted">02</span> data = pd.read_csv(<span className="code-green">&quot;dataset.csv&quot;</span>)</p>
-                  <p><span className="code-muted">03</span> insights = explore(data)</p>
-                  <p><span className="code-muted">04</span> <span className="code-blue">build</span>(insights)</p>
-                  <p><span className="code-muted">05</span> <span className="code-comment"># make data useful</span></p>
-                </div>
+                <p className="proof-panel-note">
+                  Evidence first. Model choice second. Clear communication throughout.
+                </p>
               </div>
             </motion.div>
           </div>
 
           <div className="hero-bottomline">
-            <span>CURIOUS BY NATURE. ANALYTICAL BY DESIGN.</span>
-            <a href="#featured-work">SCROLL TO EXPLORE ↓</a>
+            <span>DATA SCIENCE · MACHINE LEARNING · ANALYTICS ENGINEERING</span>
+            <a href="#featured-work">SELECTED WORK ↓</a>
           </div>
         </section>
 
-        <section className="stats-strip section-wrap">
+        <section className="stats-strip section-wrap" aria-label="Portfolio summary">
           <div className="stat-item">
             <strong>08</strong>
-            <span>Featured projects</span>
+            <span>Projects in portfolio</span>
           </div>
           <div className="stat-item">
-            <strong>10</strong>
-            <span>Learning credentials</span>
+            <strong>02</strong>
+            <span>Detailed case studies</span>
+          </div>
+          <div className="stat-item">
+            <strong>08</strong>
+            <span>Published credentials</span>
           </div>
           <div className="stat-item">
             <strong>TY</strong>
             <span>B.Sc. Computer Science</span>
-          </div>
-          <div className="stat-item">
-            <strong>01</strong>
-            <span>Data Science internship</span>
           </div>
         </section>
 
@@ -173,9 +191,9 @@ export default function Home() {
           <div className="section-heading">
             <div>
               <p className="section-eyebrow">SELECTED WORK / 01</p>
-              <h2>Projects built to solve problems.</h2>
+              <h2>Two projects, examined in depth.</h2>
             </div>
-            <Link href="/projects" className="text-link">All projects <span>↗</span></Link>
+            <Link href="/projects" className="text-link">All 8 projects <span>↗</span></Link>
           </div>
 
           <div className="featured-grid">
@@ -188,27 +206,27 @@ export default function Home() {
               >
                 <div className={"featured-art featured-art-" + project.visual}>
                   <div className="featured-art-top">
-                    <span>PROJECT / {project.number}</span>
-                    <span>LIVE BUILD</span>
+                    <span>CASE STUDY / {project.number}</span>
+                    <span>LIVE APPLICATION</span>
                   </div>
                   <div className="featured-art-content">
                     {project.visual === "hitman" ? (
                       <>
-                        <span className="art-overline">CAREER INTELLIGENCE</span>
+                        <span className="art-overline">CRICKET CAREER ANALYTICS</span>
                         <strong className="hitman-wordmark">HITMAN<span>360</span></strong>
                         <div className="art-data-bars"><i /><i /><i /><i /><i /><i /><i /></div>
-                        <span className="art-caption">CRICKET · PERFORMANCE · INSIGHT</span>
+                        <span className="art-caption">BALL-BY-BALL DATA · CAREER INSIGHT</span>
                       </>
                     ) : (
                       <>
-                        <span className="art-overline">LOGISTICS INTELLIGENCE</span>
+                        <span className="art-overline">LOGISTICS DECISION SUPPORT</span>
                         <strong className="logishield-wordmark">LOGI<span>SHIELD</span></strong>
                         <div className="route-map"><i /><i /><i /><i /><b /></div>
-                        <span className="art-caption">PREDICT · MONITOR · RECOVER</span>
+                        <span className="art-caption">PREDICT · MONITOR · PLAN</span>
                       </>
                     )}
                   </div>
-                  <div className="featured-art-footer"><span>DATA SYSTEMS</span><span>↗</span></div>
+                  <div className="featured-art-footer"><span>PROJECT DETAIL</span><span>↗</span></div>
                 </div>
 
                 <div className="featured-card-body">
@@ -219,22 +237,26 @@ export default function Home() {
                     {project.stack.map((item) => <span key={item}>{item}</span>)}
                   </div>
                   <div className="project-links">
-                    <a href={project.url} target="_blank" rel="noreferrer" className="primary-button">Open project ↗</a>
+                    <Link href={project.caseStudy} className="primary-button">Read case study ↗</Link>
+                    <a href={project.url} target="_blank" rel="noreferrer" className="secondary-button">Live product</a>
                     <a href={project.repo} target="_blank" rel="noreferrer" className="secondary-button">Source code</a>
                   </div>
                 </div>
               </motion.article>
             ))}
           </div>
+          <p className="section-note case-study-note">
+            The case studies distinguish implemented application features from offline model experiments and document current limitations.
+          </p>
         </section>
 
         <section className="section-wrap section-block">
           <div className="section-heading">
             <div>
-              <p className="section-eyebrow">WHAT I DO / 02</p>
-              <h2>From analysis to application.</h2>
+              <p className="section-eyebrow">WORKING METHOD / 02</p>
+              <h2>From question to usable result.</h2>
             </div>
-            <p className="section-note">A practical approach to working with data, models and software.</p>
+            <p className="section-note">A practical workflow that values sound analysis over impressive-sounding claims.</p>
           </div>
           <div className="focus-grid">
             {focusAreas.map((area) => (
@@ -242,7 +264,6 @@ export default function Home() {
                 <span className="focus-number">{area.number}</span>
                 <h3>{area.title}</h3>
                 <p>{area.text}</p>
-                <span className="focus-arrow">↗</span>
               </article>
             ))}
           </div>
@@ -252,9 +273,9 @@ export default function Home() {
           <div className="section-heading">
             <div>
               <p className="section-eyebrow">TOOLKIT / 03</p>
-              <h2>Tools I work with.</h2>
+              <h2>Tools used across my projects.</h2>
             </div>
-            <Link href="/about" className="text-link">More about me <span>↗</span></Link>
+            <Link href="/about" className="text-link">Skills and background <span>↗</span></Link>
           </div>
           <div className="skills-cloud">
             {skills.map((skill, index) => (
@@ -265,12 +286,12 @@ export default function Home() {
 
         <section className="section-wrap contact-banner">
           <div>
-            <p className="section-eyebrow">HAVE A PROJECT OR OPPORTUNITY?</p>
-            <h2>Let&apos;s build something<br />meaningful with data.</h2>
-            <p>For Data Science roles, analytics projects and collaboration.</p>
+            <p className="section-eyebrow">OPEN TO PROFESSIONAL OPPORTUNITIES</p>
+            <h2>Let&apos;s solve a real problem<br />with data.</h2>
+            <p>For Data Science roles, analytics work and technical collaboration.</p>
           </div>
           <div className="contact-banner-actions">
-            <Link href="/contact" className="primary-button">Get in touch ↗</Link>
+            <Link href="/contact" className="primary-button">Contact me ↗</Link>
             <a href="mailto:yashshelke9129@gmail.com" className="secondary-button">Send an email</a>
           </div>
         </section>
