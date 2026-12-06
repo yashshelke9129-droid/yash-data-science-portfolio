@@ -5,15 +5,15 @@ export default function Footer() {
     <footer className="site-footer">
       <div className="footer-inner">
         <div className="footer-main">
-          <div className="footer-identity">
-            <Link href="/" className="footer-brand">YASH SHELKE<span>.</span></Link>
-            <p>Data Science · Machine Learning · Analytics</p>
+          <div>
+            <Link href="/" className="footer-brand">YASH<span>/</span>DATA</Link>
+            <p>Building practical data projects with curiosity and purpose.</p>
           </div>
           <div className="footer-links">
             <Link href="/projects">Projects</Link>
             <Link href="/about">About</Link>
-            <Link href="/certificates">Certificates</Link>
             <Link href="/resume">Resume</Link>
+            <Link href="/contact">Contact</Link>
           </div>
           <div className="footer-links">
             <a href="https://www.linkedin.com/in/yashshelke8939/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
@@ -23,7 +23,7 @@ export default function Footer() {
         </div>
         <div className="footer-bottom">
           <span>© {new Date().getFullYear()} Yash Harish Shelke</span>
-          <span>Built with care and curiosity.</span>
+          <span>Designed & built with care.</span>
         </div>
       </div>
     </footer>
