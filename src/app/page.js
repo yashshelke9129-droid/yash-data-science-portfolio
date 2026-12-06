@@ -101,7 +101,7 @@ export default function Home() {
 
         <section className="proof-strip page-container" aria-label="Profile summary">
           <div><strong>08</strong><span>Projects showcased</span></div>
-          <div><strong>10</strong><span>Listed credentials</span></div>
+          <div><strong>08</strong><span>Available credentials</span></div>
           <div><strong>03</strong><span>Areas of focus</span></div>
           <div><strong>MUM</strong><span>Mumbai, India</span></div>
         </section>

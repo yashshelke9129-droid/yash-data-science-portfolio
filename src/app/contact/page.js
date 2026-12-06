@@ -10,11 +10,12 @@ export default function ContactSection() {
 
   const handleSubmit = async (event) => {
     event.preventDefault();
+    const form = event.currentTarget;
     setLoading(true);
     setStatus("");
 
     try {
-      const formData = new FormData(event.currentTarget);
+      const formData = new FormData(form);
       const response = await fetch("https://formspree.io/f/xykapjkk", {
         method: "POST",
         body: formData,
@@ -23,7 +24,7 @@ export default function ContactSection() {
 
       if (response.ok) {
         setStatus("Thanks for reaching out. Your message has been sent.");
-        event.currentTarget.reset();
+        form.reset();
       } else {
         const data = await response.json().catch(() => null);
         setStatus(data?.errors?.map((error) => error.message).join(", ") || "Unable to send your message. Please try again.");
