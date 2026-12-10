@@ -8,6 +8,18 @@ import Link from "next/link";
 
 const dataProjects = [
   {
+    title: "AIRLINE 360",
+    type: "Airline Operations & Intelligence Dashboard",
+    category: "Aviation Analytics",
+    visual: "airline",
+    description:
+      "An aviation performance dashboard using published U.S. DOT / BTS aggregate records for Delta Air Lines. It brings together monthly on-time trends, carrier benchmarking, delay-cause attribution and cancellation analysis, with transparent source definitions and reporting limitations. Flight-level ingestion and predictive modelling are planned next steps.",
+    tech: ["U.S. DOT / BTS", "JavaScript", "Canvas API", "HTML5", "CSS3"],
+    liveUrl: "https://airline-360-yashshelke.vercel.app/",
+    repoUrl: "https://github.com/yashshelke9129-droid/AIRLINE-360",
+    liveLabel: "Live dashboard"
+  },
+  {
     title: "HITMAN 360",
     type: "Cricket Analytics & Career Intelligence",
     category: "Sports Analytics",
@@ -111,7 +123,7 @@ const dataProjects = [
   }
 ];
 
-const filters = ["All", "Full Stack", "Machine Learning", "Data Analytics", "Sports Analytics"];
+const filters = ["All", "Aviation Analytics", "Full Stack", "Machine Learning", "Data Analytics", "Sports Analytics"];
 
 export default function Projects() {
   const [activeFilter, setActiveFilter] = useState("All");
@@ -136,7 +148,7 @@ export default function Projects() {
           <h1>Projects that connect<br /><span className="gradient-text">data with decisions.</span></h1>
           <p>Explore analytics dashboards, machine learning workflows and full-stack data applications. Each project links to its live experience or working repository.</p>
           <div className="projects-intro-meta">
-            <span><strong>08</strong> projects</span>
+            <span><strong>09</strong> projects</span>
             <span><strong>04</strong> focus areas</span>
             <span>Built with Python and modern data tools</span>
           </div>
