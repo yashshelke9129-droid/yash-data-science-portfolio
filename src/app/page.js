@@ -170,7 +170,7 @@ export default function Home() {
 
         <section className="stats-strip section-wrap" aria-label="Portfolio summary">
           <div className="stat-item">
-            <strong>08</strong>
+            <strong>09</strong>
             <span>Projects in portfolio</span>
           </div>
           <div className="stat-item">
@@ -193,7 +193,7 @@ export default function Home() {
               <p className="section-eyebrow">SELECTED WORK / 01</p>
               <h2>Two projects, examined in depth.</h2>
             </div>
-            <Link href="/projects" className="text-link">All 8 projects <span>↗</span></Link>
+            <Link href="/projects" className="text-link">All 9 projects <span>↗</span></Link>
           </div>
 
           <div className="featured-grid">
