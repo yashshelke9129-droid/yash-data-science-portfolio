@@ -1,138 +1,139 @@
 %PDF-1.4
+% ASCII-RESUME
+ ReportLab Generated PDF document (opensource)
 1 0 obj
-<< /Type /Catalog /Pages 2 0 R >>
+<<
+/F1 2 0 R /F2 3 0 R
+>>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+<<
+/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+>>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Resources << /Font << /F1 4 0 R /F2 5 0 R >> >> /Contents 6 0 R /Annots [7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R] >>
+<<
+/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+>>
 endobj
 4 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+<<
+/A <<
+/S /URI /Type /Action /URI (mailto:yashshelke9129@gmail.com)
+>> /Border [ 0 0 0 ] /Rect [ 213.6309 751.6698 333.2828 762.8898 ] /Subtype /Link /Type /Annot
+>>
 endobj
 5 0 obj
-<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://linkedin.com/in/yashshelke8939)
+>> /Border [ 0 0 0 ] /Rect [ 37 740.5198 72.343 751.7398 ] /Subtype /Link /Type /Annot
+>>
 endobj
 6 0 obj
-<< /Length 8199 >>
-stream
-q 0.910 0.480 0.120 RG 2.20 w 36.00 824.00 m 559.00 824.00 l S Q
-BT /F2 19.00 Tf 0.060 0.150 0.250 rg 1 0 0 1 36.00 802.00 Tm (YASH HARISH SHELKE) Tj ET
-BT /F2 9.00 Tf 0.780 0.340 0.110 rg 1 0 0 1 36.00 784.00 Tm (DATA SCIENCE | MACHINE LEARNING | PYTHON & ANALYTICS) Tj ET
-BT /F1 8.50 Tf 0.170 0.190 0.220 rg 1 0 0 1 36.00 768.00 Tm (Mumbai, Maharashtra | +91 9136486029 | yashshelke9129@gmail.com) Tj ET
-BT /F2 8.20 Tf 0.820 0.360 0.120 rg 1 0 0 1 36.00 751.00 Tm (LinkedIn) Tj ET
-BT /F1 8.20 Tf 0.450 0.470 0.500 rg 1 0 0 1 78.00 751.00 Tm (|) Tj ET
-BT /F2 8.20 Tf 0.820 0.360 0.120 rg 1 0 0 1 88.00 751.00 Tm (GitHub) Tj ET
-BT /F1 8.20 Tf 0.450 0.470 0.500 rg 1 0 0 1 124.00 751.00 Tm (|) Tj ET
-BT /F2 8.20 Tf 0.820 0.360 0.120 rg 1 0 0 1 134.00 751.00 Tm (Portfolio) Tj ET
-BT /F2 9.10 Tf 0.080 0.190 0.310 rg 1 0 0 1 36.00 730.00 Tm (PROFESSIONAL SUMMARY) Tj ET
-q 0.820 0.850 0.880 RG 0.60 w 36.00 725.00 m 559.00 725.00 l S Q
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 36.00 715.00 Tm (TYBSc Computer Science student focused on Data Science and Machine Learning, with hands-on experience building) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 36.00 703.00 Tm (predictive models, analytics dashboards, and end-to-end data applications. Skilled in Python, SQL, data preparation,) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 36.00 691.00 Tm (exploratory analysis, feature engineering, model evaluation, and communicating actionable insights.) Tj ET
-BT /F2 9.10 Tf 0.080 0.190 0.310 rg 1 0 0 1 36.00 671.00 Tm (TECHNICAL SKILLS) Tj ET
-q 0.820 0.850 0.880 RG 0.60 w 36.00 666.00 m 559.00 666.00 l S Q
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 36.00 656.00 Tm (Programming & Querying: Python, SQL) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 36.00 644.00 Tm (Data Analysis: Pandas, NumPy, data cleaning, exploratory data analysis \(EDA\), feature engineering, statistics) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 36.00 632.00 Tm (Machine Learning: Scikit-learn, regression, classification, predictive modeling, model evaluation) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 36.00 620.00 Tm (Visualization: Matplotlib, Seaborn, Streamlit dashboards, data storytelling) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 36.00 608.00 Tm (Tools & Platforms: FastAPI, PostgreSQL, Jupyter Notebook, Google Colab, VS Code, Git, GitHub, Next.js, Tailwind CSS) Tj ET
-BT /F2 9.10 Tf 0.080 0.190 0.310 rg 1 0 0 1 36.00 584.00 Tm (SELECTED PROJECTS) Tj ET
-q 0.820 0.850 0.880 RG 0.60 w 36.00 579.00 m 559.00 579.00 l S Q
-BT /F2 8.70 Tf 0.080 0.150 0.230 rg 1 0 0 1 36.00 568.00 Tm (AIRLINE 360 | Airline Operations & Intelligence Dashboard) Tj ET
-BT /F2 8.20 Tf 0.820 0.360 0.120 rg 1 0 0 1 390.00 568.00 Tm (Live Dashboard) Tj ET
-BT /F2 8.20 Tf 0.820 0.360 0.120 rg 1 0 0 1 474.00 568.00 Tm (GitHub) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 44.00 555.00 Tm (- Built an interactive airline-operations dashboard for Delta Air Lines using published U.S. DOT/BTS monthly) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 44.00 543.00 Tm (  aggregate data \(Sep 2026\), visualizing on-time performance, carrier trends, delay causes, cancellations, and diversions.) Tj ET
-BT /F2 8.70 Tf 0.080 0.150 0.230 rg 1 0 0 1 36.00 526.00 Tm (HITMAN 360 | Rohit Sharma Career Intelligence Dashboard) Tj ET
-BT /F2 8.20 Tf 0.820 0.360 0.120 rg 1 0 0 1 390.00 526.00 Tm (Live Dashboard) Tj ET
-BT /F2 8.20 Tf 0.820 0.360 0.120 rg 1 0 0 1 474.00 526.00 Tm (GitHub) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 44.00 513.00 Tm (- Built a full-stack cricket career dashboard using Cricsheet data, Python, FastAPI, PostgreSQL, and Next.js,) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 44.00 501.00 Tm (  covering career statistics, year-wise trends, competition analysis, top innings, and searchable match history.) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 44.00 489.00 Tm (- Developed interactive performance views for scoring patterns, player comparisons, and career insights through a) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 44.00 477.00 Tm (  dedicated Performance Lab.) Tj ET
-BT /F2 8.70 Tf 0.080 0.150 0.230 rg 1 0 0 1 36.00 460.00 Tm (LogiShield | Logistics Disruption Prediction & Recovery Intelligence) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 44.00 447.00 Tm (- Developed a Python, FastAPI, PostgreSQL, and Next.js platform using 100,000 shipments, 3,000 disruption) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 44.00 435.00 Tm (  records, and 120 routes.) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 44.00 423.00 Tm (- Built disruption monitoring, demand forecasting, route analysis, recovery planning, and what-if simulation; the) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 44.00 411.00 Tm (  shipment-delay model achieved 67.0% accuracy and 0.65 ROC-AUC on the project dataset.) Tj ET
-BT /F2 8.70 Tf 0.080 0.150 0.230 rg 1 0 0 1 36.00 394.00 Tm (Digital India Dashboard) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 44.00 381.00 Tm (- Created a Streamlit dashboard covering GDP, literacy, internet usage, smartphone adoption, and digital payments) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 44.00 369.00 Tm (  using Python, Pandas, data cleaning, EDA, and forecasting.) Tj ET
-BT /F2 8.70 Tf 0.080 0.150 0.230 rg 1 0 0 1 36.00 352.00 Tm (IPL Legends Analytics Dashboard) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 44.00 339.00 Tm (- Created cricket analytics views for player comparison, performance evaluation, and statistical visualization of) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 44.00 327.00 Tm (  player-level metrics.) Tj ET
-BT /F2 8.70 Tf 0.080 0.150 0.230 rg 1 0 0 1 36.00 310.00 Tm (Car Price Prediction) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 44.00 297.00 Tm (- Built a regression-based machine-learning workflow with Python, Pandas, and Scikit-learn, covering data) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 44.00 285.00 Tm (  preparation, feature handling, training, and evaluation.) Tj ET
-BT /F2 8.70 Tf 0.080 0.150 0.230 rg 1 0 0 1 36.00 268.00 Tm (Sales Forecasting System) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 44.00 255.00 Tm (- Analyzed historical sales patterns and developed a predictive workflow to estimate future trends and support) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 44.00 243.00 Tm (  data-informed business planning.) Tj ET
-BT /F2 9.10 Tf 0.080 0.190 0.310 rg 1 0 0 1 36.00 220.00 Tm (INTERNSHIP & CERTIFICATIONS) Tj ET
-q 0.820 0.850 0.880 RG 0.60 w 36.00 215.00 m 559.00 215.00 l S Q
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 36.00 205.00 Tm (- Data Science Virtual Internship - CodeAlpha | Apr-May 2026) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 36.00 193.00 Tm (- Associate Data Scientist - DataCamp | Certified June 2026) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 36.00 181.00 Tm (- GenAI-Powered Data Analytics Job Simulation - Tata / Forage) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 36.00 169.00 Tm (- Data Visualisation: Empowering Business with Effective Insights - Tata / Forage) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 36.00 157.00 Tm (- IBM Data Science 101 \(DS0101EN\) | Introduction to Data Science - Foundational Analytics Matrix) Tj ET
-BT /F2 9.10 Tf 0.080 0.190 0.310 rg 1 0 0 1 36.00 133.00 Tm (EDUCATION) Tj ET
-q 0.820 0.850 0.880 RG 0.60 w 36.00 128.00 m 559.00 128.00 l S Q
-BT /F2 8.50 Tf 0.130 0.150 0.180 rg 1 0 0 1 36.00 118.00 Tm (Bachelor of Science in Computer Science \(TYBSc\) | 2024-2027) Tj ET
-BT /F1 8.35 Tf 0.120 0.140 0.170 rg 1 0 0 1 36.00 106.00 Tm (K. V. Pendharkar College, University of Mumbai) Tj ET
-BT /F2 9.10 Tf 0.080 0.190 0.310 rg 1 0 0 1 36.00 84.00 Tm (COURSEWORK & FOCUS AREAS) Tj ET
-q 0.820 0.850 0.880 RG 0.60 w 36.00 79.00 m 559.00 79.00 l S Q
-BT /F1 7.95 Tf 0.120 0.140 0.170 rg 1 0 0 1 36.00 69.00 Tm (Data Structures | Database Management Systems | Machine Learning | Statistics | Data Analytics | Computer Organization) Tj ET
-BT /F1 7.95 Tf 0.120 0.140 0.170 rg 1 0 0 1 36.00 57.00 Tm (Applied Machine Learning | Predictive Analytics | Data Visualization | Forecasting | Business Intelligence | Supply Chain Analytics) Tj ET
-endstream
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/yashshelke9129-droid)
+>> /Border [ 0 0 0 ] /Rect [ 79.9726 740.5198 109.0698 751.7398 ] /Subtype /Link /Type /Annot
+>>
 endobj
 7 0 obj
-<< /Type /Annot /Subtype /Link /Rect [225.00 765.00 377.00 778.00] /Border [0 0 0] /A << /S /URI /URI (mailto:yashshelke9129@gmail.com) >> >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://yashshelke.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 116.6994 740.5198 150.9952 751.7398 ] /Subtype /Link /Type /Annot
+>>
 endobj
 8 0 obj
-<< /Type /Annot /Subtype /Link /Rect [35.00 749.00 73.00 761.00] /Border [0 0 0] /A << /S /URI /URI (https://linkedin.com/in/yashshelke8939) >> >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://airline-360-yashshelke.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 314.1096 559.5498 386.879 571.1898 ] /Subtype /Link /Type /Annot
+>>
 endobj
 9 0 obj
-<< /Type /Annot /Subtype /Link /Rect [87.00 749.00 120.00 761.00] /Border [0 0 0] /A << /S /URI /URI (https://github.com/yashshelke9129-droid) >> >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/yashshelke9129-droid/AIRLINE-360)
+>> /Border [ 0 0 0 ] /Rect [ 394.9882 559.5498 427.3183 571.1898 ] /Subtype /Link /Type /Annot
+>>
 endobj
 10 0 obj
-<< /Type /Annot /Subtype /Link /Rect [133.00 749.00 173.00 761.00] /Border [0 0 0] /A << /S /URI /URI (https://yashshelke.vercel.app/) >> >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://hitman-360-plum.vercel.app/)
+>> /Border [ 0 0 0 ] /Rect [ 315.7198 522.7498 388.4892 534.3898 ] /Subtype /Link /Type /Annot
+>>
 endobj
 11 0 obj
-<< /Type /Annot /Subtype /Link /Rect [389.00 566.00 460.00 578.00] /Border [0 0 0] /A << /S /URI /URI (https://airline-360-yashshelke.vercel.app/) >> >>
+<<
+/A <<
+/S /URI /Type /Action /URI (https://github.com/yashshelke9129-droid/HITMAN360)
+>> /Border [ 0 0 0 ] /Rect [ 396.5984 522.7498 428.9285 534.3898 ] /Subtype /Link /Type /Annot
+>>
 endobj
 12 0 obj
-<< /Type /Annot /Subtype /Link /Rect [473.00 566.00 505.00 578.00] /Border [0 0 0] /A << /S /URI /URI (https://github.com/yashshelke9129-droid/AIRLINE-360) >> >>
+<<
+/Annots [ 4 0 R 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R ] /Contents 16 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 15 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 
+  /Trans <<
+
+>> /Type /Page
+>>
 endobj
 13 0 obj
-<< /Type /Annot /Subtype /Link /Rect [389.00 524.00 460.00 536.00] /Border [0 0 0] /A << /S /URI /URI (https://hitman-360-plum.vercel.app/) >> >>
+<<
+/PageMode /UseNone /Pages 15 0 R /Type /Catalog
+>>
 endobj
 14 0 obj
-<< /Type /Annot /Subtype /Link /Rect [473.00 524.00 505.00 536.00] /Border [0 0 0] /A << /S /URI /URI (https://github.com/yashshelke9129-droid/HITMAN360) >> >>
+<<
+/Author (Yash Harish Shelke) /CreationDate (D:20261210081749+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261210081749+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (One-page Data Science Resume) /Title (Yash Harish Shelke - Resume) /Trapped /False
+>>
 endobj
 15 0 obj
-<< /Title (Yash Harish Shelke - Resume) /Author (Yash Harish Shelke) /Subject (One-page Data Science Resume) >>
+<<
+/Count 1 /Kids [ 12 0 R ] /Type /Pages
+>>
+endobj
+16 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 3494
+>>
+stream
+Gb"/)gN)&['n+D0i2%<hPo/@2m7V.b[["q>,1>^d`\\.l08N>k7,\\T]9I!dlgM^[8EX]%=G6Vljs1.VK!QaQP@TG/Zh5=PJY@Y@L)o^PU@MMh<X;KPK#rWJ5YG@FfGMBa#:MQ4'c,h\\:pa$c)j>I*318_4q^0i>[E%k72LRY<<IODN[VOWU?^Dm";80&67>IX)a)alh%VjSsf/^NLEWq'*$P<RU8X2;;(^UKp<o2#cAWX-pDl26.0lhaQC04IQaL#lR0TdN)SOV^"#9\\b#'1H7fD7hu&D5.=.'1WB9q<NsB!(:]GmqS_R%L@@005iPJN?R\\.>fOCFW@WQF'7;c?Wt`CP,F8[VR1)2XI,h)kNfM-VWhU_qm'*Y:iiK]=?^-IaXBD9A0HK@fpL!VW:Pb;*C3g-_3ONH8@+=cU>"^H(ejU7&T0b,POG_PjC2Le]ktCp>>7/TDKTq<'6I1m3GImWdb"r7gn#/k^rt,*0fL=(m>akuu[N$.;hqYuGdkPGLmWl.EUl=cR#RNkW2";)HC7%/%qlometJ1q=pk32t\\V_#5p+m5\\_ojl0:;R\\`#KV@cPs_U<s)OX^bA;NHU5W_-:oT%X&,Cufm%.mO:/XtMHaq7"Y<Ot]6hOs(dQ%K6Un_5;LZ,r"L'K#MA%Ce<SA`lKiM$&gXK@m!dRfjmEo48=-M;nEWBF\\1ORmRFVopPJq;e-jVGNO+e1*-hQ28O-+gb)dkW/^p@D8;P[s%5GcfFe"*bW*i=5JgLW`#u+G`FALR.Xl3I2LBkopN9&OVMipOQgsS1G,g/bM"%M_bMURYT71Z96d>$&A5Tq7eOlAJ;UELgQfOnn?I_d>_"O=</#+3dp.4"!1dO9]!dKIfQCn2n9jF*HgW`ro&$rG8gmBqki`hF.OdsP)r>#8=88MDZ9!irH=.bHbj88Jcu3ujO9,[s,kqRB5;(6TEL!Pa4&&V3(ZFL>_7oENu]RYp0>FnYX+_8ULYi2QHr4ILFaB:`g>P,@VY?9@j7o72:SQH,R?&@FkJ:Y>sIajX7Mj-Y2_4o/'>HikJj/e!"S[<D_%Lk^KX,[#KEm0bb\\Fn-NaCWIY-))j/-fqqNo+<n;s;)^S;FK\\b32^bAoHh63Q<%Sr_A&/1fckW3Rm+76X4qAXt%A8qib5)^"\\qb=3b"5G9W!*cf:Wj[A4g\\!'O!=4hnZpsocrVt$.kO@5d2uib,;$[K$pr2_\\pt29G`d"OGUt4%N[WYU6'2EVcO!(8W5GElR;"W]7s2J%R=:So"lOJ<@48=)Hu-rtiI\\VHE=^=BJjG%n6[pSl%50ckP`\\D'hY,<AR]_01#AJk--XT%3'G;7[9`+mQ!2q'uRIgaZ`!6<d:P"N2T(`G:C[c)n<-rO?)%HMk&4,"L"J:]%>f/<<PkoRi!T=q$.(PZN8(Fmj7HP@'[O("0%M6+>qX7#nC-_0HfN`K],>4J7CRr)/8<cl@=O3h#4.]5m"/2,<Lc(O]&LW;`ciI.SL("tJ,(ir`(CZcIYD"!haab)R%Gd0BAp$HF-h+*bf$a$O`Lds%'2BS8RP16$NAoB"^JEfk1TRBi+3ui`!ZcmuWc,e2+!*)rD\\UB@??r/pJ7DE45iD]PECIaSMJk`8`jb%\\:l[OSP)*12RNlJ^8:ep8=8T((6kh\\]&7%r#KSES-a&Cjt,#?iP!_'O!ITU#J"R.dmWQdN83UoXp<*;)(+hXl/QVX(tI7@^u?o+=H0]X%7&=e@Ubn6%P,']>?GQX]`C(#J*DMk0'n!16f_6CQ`b48q2TG=\\<MGGW]$LcI_kWt]>gQ&iM:e*8\\me.Eh+SSjiG[5i+N;ZCn>2s[qY+a'ackaY=%<)eLirAL1*hKt'4C2oT3BY]pN1rKA_;H(43=Tj4is=R_h#anai;bJ4"pkqkla9@]d6c*/d?`T2]b?:0Sp;EN>8c-^)pi^*HWlLHJ'^2eKM`5h:@#mI%#BUQ`u9X84;b.g9,1qP5Z:7.pc4.%*=AM:HfHe*G9d5N%!Qs%_aqRFjLu2d=9PUB@tklVb5!CeDLt])+5r_*/LT'lCmn#8ep1H%ee%;3$Y#dOE'F]9cB8jR3:&S&X+\\bA\\TeP)9[X[Kes&QGO:;.VU]VO`+tk_aqH9r]iT#8A-R,BF45=mr_n+%uoRA+4pr1V=nJ1&oL7fa64^"(JZ)1Yt&dHb7`'ChT<"?WVc9_/6XJdn+6t#(pWR@:-U_e9V08"$S0GO?WDp)-$)klb"Q<$^r87M!An.H&CSRP:FfO9]NaVXGZ;YA93RJSjRIC_fMNQ\\>trr\\?L>5._Zm;G*5Esip_<]q^H@j.os1+c)s$iCm,JDcES>inY-IPp?$f)pI=`[B(&oFDR6"Bl@[3!ch(UZZ"4K=(.6^ofu_acNYR_\\$9'Uj0(V5-Y@;<dqN:*'eGc"DAijF17FrHoUF8\\AfD.e#Tu8JPoJ`GQjhELiL]q^`6lRQtG)o\\Zg6LL,T01(!n"@@u]+&(hW77AMeM0ffD]L0X_n\\MuB*L*R?'G6<:a.<_#guID.,L])K=L8/(#QJ8EPS\\$bZjV<dL_ao1h^<`;8"n%&`V-sbDFocqc'qk9#Vj#Z@Bq"Wh+CPE@a1__nVG&5@W_%"K:j7W.dJlWT?qum4_4%F;h"m.H=ip*2?3i_4"]he7SAX)%Q#QO\\2ifVtYghQrii,$+fdX7:Nq&>%QY`In5DAdqn-3jXS3dO:4^-[?5*'lB-[\\X5iD$i`B^'Raj=`SsE0Ema>J2gS=>+hi+VDJpm,12FXl(#8lZ">F/@!0[ToOTJsTdt7m6++qB1p;dGT-bQ+&(Toro.m+B>J]4VI>M]PQ1!VoGN5YeRSUVTnI,Q`?o7VuBB+R/O0>G$TB)u_?#a]D,d/58E0@,6>,Ur[V3iRY2.X]bg?L0peF))&Y;Bmg&.9]++G`j$*3HeL[cVMGh(8#%if,p!3LIe1)phr-N*@!15^C4`c/Jm-XPa0_*+rZtJE2YA.4">Z&u<@M[Qo"!q'P1iCcNl"47:GCHNMhdgXeuj6@MNCaD:H!R-4),+$%r'ni:BCquje4Ji'OcJJ?Wr&2]8#DB7oZdg#$15`D"%;N])2Bk<@0:iYPkSc319N__<P_5,-Z\\iCXS140p5Da$GK!NtuM/?=L@pi5Kr51in&72.D3UJA$H0o2%^DnpaXV,[\\[1Z)kj>nPo?4K"Qi`EXFTCW@LcS-!eJB`D(th>_B0.Hh3h76+FpNAkSBnB2.te[HA`-iipd++@;s;b:%PS^:$E8C?kuZ0tP;QI&\\>c(GQLEIJ9&E0*O$iSDY!;B73m%C`,/2UYe4>rAVh`.L7`\\t48DIpL;`6b,:j)I.X1SWDRdCRq3N[*m3MB'`q9aQB,cX4d>LQnS&^8c=Yi)FXWAW/LePb=B&X"mdL"(VIkj[26ThrurA9]_41fI_(0HTA*&Nb#csgrHS#>Z=ECpB:5r6TZb*k66:T>#.?GE.^/9#]6mhl5X0IWkg(jDmMt>@.mTLk)`1ZLK\\k"bB.\\H(+&C+1=9~>endstream
 endobj
 xref
-0 16
+0 17
 0000000000 65535 f 
-0000000009 00000 n 
-0000000058 00000 n 
-0000000115 00000 n 
-0000000320 00000 n 
-0000000390 00000 n 
-0000000465 00000 n 
-0000008716 00000 n 
-0000008873 00000 n 
-0000009035 00000 n 
-0000009199 00000 n 
-0000009356 00000 n 
-0000009525 00000 n 
-0000009703 00000 n 
-0000009865 00000 n 
-0000010041 00000 n 
+0000000061 00000 n 
+0000000102 00000 n 
+0000000209 00000 n 
+0000000321 00000 n 
+0000000504 00000 n 
+0000000686 00000 n 
+0000000876 00000 n 
+0000001058 00000 n 
+0000001251 00000 n 
+0000001454 00000 n 
+0000001642 00000 n 
+0000001844 00000 n 
+0000002112 00000 n 
+0000002182 00000 n 
+0000002489 00000 n 
+0000002550 00000 n 
 trailer
-<< /Size 16 /Root 1 0 R /Info 15 0 R >>
+<<
+/ID 
+[<95f15a0651103f4bf3806bc557b8e00e><95f15a0651103f4bf3806bc557b8e00e>]
+% ReportLab generated PDF document -- digest (opensource)
+
+/Info 14 0 R
+/Root 13 0 R
+/Size 17
+>>
 startxref
-10169
+6136
 %%EOF
