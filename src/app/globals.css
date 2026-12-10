@@ -430,6 +430,15 @@ button, input { font: inherit; }
 .project-detail-art-logishield, .project-detail-art-car { background: radial-gradient(circle at 77% 30%, rgba(250,204,21,.2), transparent 36%), linear-gradient(135deg, #261909, #100c07 70%); }
 .project-detail-art-digital, .project-detail-art-sales { background: radial-gradient(circle at 77% 30%, rgba(245,158,11,.2), transparent 36%), linear-gradient(135deg, #27170a, #100c07 70%); }
 .project-detail-art-student, .project-detail-art-iris, .project-detail-art-ipl { background: radial-gradient(circle at 77% 30%, rgba(52,211,153,.16), transparent 36%), linear-gradient(135deg, #261a0b, #100c07 70%); }
+.project-detail-art-airline {
+  background:
+    radial-gradient(circle at 78% 28%, rgba(73,183,236,.3), transparent 39%),
+    radial-gradient(circle at 18% 90%, rgba(244,184,75,.12), transparent 35%),
+    linear-gradient(135deg, #0b2542, #102c49 62%, #0b1829);
+}
+.project-detail-art-airline .project-art-lines i {
+  background: linear-gradient(180deg, #49b7ec, rgba(21,151,212,.12));
+}
 .project-art-label { color: #ffffff; font: 700 8px/1.5 ui-monospace, monospace; letter-spacing: .17em; }
 .project-detail-art strong { margin-top: 16px; max-width: 85%; color: #f8fafc; font-size: clamp(20px, 3vw, 30px); font-weight: 850; letter-spacing: -.055em; }
 .project-art-lines { display: flex; align-items: end; gap: 5px; height: 23px; margin-top: 14px; }
