@@ -432,12 +432,12 @@ button, input { font: inherit; }
 .project-detail-art-student, .project-detail-art-iris, .project-detail-art-ipl { background: radial-gradient(circle at 77% 30%, rgba(52,211,153,.16), transparent 36%), linear-gradient(135deg, #261a0b, #100c07 70%); }
 .project-detail-art-airline {
   background:
-    radial-gradient(circle at 78% 28%, rgba(73,183,236,.3), transparent 39%),
-    radial-gradient(circle at 18% 90%, rgba(244,184,75,.12), transparent 35%),
-    linear-gradient(135deg, #0b2542, #102c49 62%, #0b1829);
+    radial-gradient(circle at 78% 28%, rgba(250,204,21,.22), transparent 39%),
+    radial-gradient(circle at 18% 90%, rgba(251,146,60,.2), transparent 35%),
+    linear-gradient(135deg, #2b1908, #100c07 68%, #1b1208);
 }
 .project-detail-art-airline .project-art-lines i {
-  background: linear-gradient(180deg, #49b7ec, rgba(21,151,212,.12));
+  background: linear-gradient(180deg, #facc15, rgba(251,146,60,.12));
 }
 .project-art-label { color: #ffffff; font: 700 8px/1.5 ui-monospace, monospace; letter-spacing: .17em; }
 .project-detail-art strong { margin-top: 16px; max-width: 85%; color: #f8fafc; font-size: clamp(20px, 3vw, 30px); font-weight: 850; letter-spacing: -.055em; }
