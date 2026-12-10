@@ -250,6 +250,89 @@ export default function Home() {
           </p>
         </section>
 
+        <section className="section-wrap section-block airline-project-section" aria-labelledby="airline-spotlight-title">
+          <div className="section-heading">
+            <div>
+              <p className="section-eyebrow">ADDITIONAL PROJECT / AVIATION ANALYTICS</p>
+              <h2>Airline operations, made measurable.</h2>
+            </div>
+            <p className="section-note">A standalone analytics dashboard using published aviation data.</p>
+          </div>
+
+          <motion.article
+            className="airline-spotlight-card"
+            whileHover={{ y: -4 }}
+            transition={{ duration: 0.22 }}
+          >
+            <div className="airline-spotlight-visual">
+              <div className="airline-spotlight-visual-top">
+                <span>AIRLINE 360 / OPERATIONS INTELLIGENCE</span>
+                <span className="airline-live-indicator"><i /> LIVE DASHBOARD</span>
+              </div>
+
+              <div className="airline-spotlight-brand">
+                <span className="airline-spotlight-orbit" aria-hidden="true" />
+                <strong>AIRLINE <em>360</em></strong>
+                <p>PERFORMANCE · RELIABILITY · INSIGHT</p>
+              </div>
+
+              <div className="airline-spotlight-modules" aria-label="Dashboard modules">
+                <span>ON-TIME TRENDS</span>
+                <span>CARRIER BENCHMARK</span>
+                <span>DELAY CAUSES</span>
+                <span>CANCELLATIONS</span>
+              </div>
+
+              <div className="airline-spotlight-visual-bottom">
+                <span>DATA BASIS / U.S. DOT · BTS</span>
+                <span>DELTA AIR LINES</span>
+              </div>
+            </div>
+
+            <div className="airline-spotlight-copy">
+              <p className="project-category">AVIATION ANALYTICS · DATA VISUALIZATION</p>
+              <h3 id="airline-spotlight-title">AIRLINE 360</h3>
+              <p className="project-description">
+                An independent airline operations dashboard centred on Delta Air Lines.
+                It brings published U.S. Department of Transportation and Bureau of
+                Transportation Statistics data into one place for monthly on-time
+                performance, carrier comparisons, delay-cause analysis and cancellation
+                monitoring.
+              </p>
+              <div className="tag-list">
+                {["U.S. DOT / BTS", "JavaScript", "Canvas API", "HTML5", "CSS3"].map((item) => (
+                  <span key={item}>{item}</span>
+                ))}
+              </div>
+              <p className="airline-spotlight-note">
+                Current views use published aggregate statistics; flight-level ingestion,
+                predictive modelling and live flight tracking are not claimed as implemented.
+              </p>
+              <div className="project-links">
+                <a
+                  href="https://airline-360-yashshelke.vercel.app/"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="primary-button"
+                >
+                  Open live dashboard ↗
+                </a>
+                <a
+                  href="https://github.com/yashshelke9129-droid/AIRLINE-360"
+                  target="_blank"
+                  rel="noreferrer"
+                  className="secondary-button"
+                >
+                  Source code ↗
+                </a>
+                <Link href="/projects" className="secondary-button">
+                  Browse all projects ↗
+                </Link>
+              </div>
+            </div>
+          </motion.article>
+        </section>
+
         <section className="section-wrap section-block">
           <div className="section-heading">
             <div>
