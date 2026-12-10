@@ -39,7 +39,7 @@ export default function CaseStudies() {
           <h1>Case studies, not just <span className="gradient-text">screenshots.</span></h1>
           <p>
             The problem, data, implementation choices and current limitations
-            behind two larger projects. Metrics and deployment notes are labelled
+            behind three larger projects. Metrics and deployment notes are labelled
             according to what the codebase actually implements.
           </p>
           <div className="case-hero-links">
@@ -219,6 +219,129 @@ export default function CaseStudies() {
             <a href="https://github.com/yashshelke9129-droid/Logishield/blob/main/docs/ML_PIPELINE.md" target="_blank" rel="noreferrer">ML pipeline notes ↗</a>
             <a href="https://github.com/yashshelke9129-droid/Logishield/blob/main/docs/BASELINE_AUDIT.md" target="_blank" rel="noreferrer">Engineering audit ↗</a>
             <a href="https://github.com/yashshelke9129-droid/Logishield/blob/main/models/delay_prediction/train_delay_model.py" target="_blank" rel="noreferrer">Training code ↗</a>
+          </div>
+        </article>
+
+        <article id="airline-360" className="case-study">
+          <div className="case-study-header">
+            <div>
+              <SectionLabel>CASE STUDY / 03 · AVIATION ANALYTICS</SectionLabel>
+              <h2>AIRLINE 360</h2>
+              <p className="case-study-subtitle">Airline operations intelligence from published U.S. aviation statistics</p>
+            </div>
+            <div className="case-study-actions">
+              <a className="primary-button" href="https://airline-360-yashshelke.vercel.app/" target="_blank" rel="noreferrer">Open live dashboard ↗</a>
+              <a className="secondary-button" href="https://github.com/yashshelke9129-droid/AIRLINE-360" target="_blank" rel="noreferrer">Inspect source ↗</a>
+            </div>
+          </div>
+
+          <div className="case-summary-grid">
+            <div className="case-summary-main">
+              <h3>The problem</h3>
+              <p>
+                Airline performance is reported across several statistical tables
+                and measures. AIRLINE 360 brings selected published operating
+                statistics into one interactive dashboard so that on-time
+                performance, carrier comparisons, delay causes and cancellations
+                can be explored through a consistent interface. Delta Air Lines
+                is the primary carrier in the current analysis.
+              </p>
+            </div>
+            <div className="case-fact-card">
+              <span>PRIMARY DATA BASIS</span>
+              <strong>U.S. DOT / BTS</strong>
+              <p>November 2026 Air Travel Consumer Report, reporting September 2026 results.</p>
+            </div>
+          </div>
+
+          <div className="case-content-grid">
+            <section className="case-content-card">
+              <h3>What the dashboard exposes</h3>
+              <ul className="case-list">
+                <li>Executive overview of published Delta operating measures and key indicators.</li>
+                <li>Monthly on-time arrival trends and comparable year-to-date values.</li>
+                <li>September 2026 reporting-carrier benchmark comparisons.</li>
+                <li>Delay-cause breakdown for Delta.</li>
+                <li>Monthly and year-to-date cancellation statistics.</li>
+                <li>Data and methodology notes with source links, definitions, reporting bases and limitations.</li>
+              </ul>
+            </section>
+            <section className="case-content-card">
+              <h3>Data-to-dashboard workflow</h3>
+              <p>
+                The dashboard uses published aggregate values from selected U.S.
+                DOT and BTS tables. Each view is tied to its stated source table
+                and reporting basis so monthly operating measures, marketing-carrier
+                trends and year-to-date figures are not silently treated as
+                interchangeable.
+              </p>
+              <Flow steps={["U.S. DOT / BTS reports", "Select source tables", "Record reporting basis", "Present and compare metrics", "Document methodology"]} />
+              <p className="case-tech-line"><strong>Stack:</strong> HTML5, CSS3, vanilla JavaScript, Canvas API and a Node.js static build script.</p>
+            </section>
+          </div>
+
+          <section className="case-content-card case-metrics-section">
+            <div className="case-section-heading">
+              <div>
+                <h3>Published source tables used</h3>
+                <p>Tables are selected according to the metric and reporting basis shown in each dashboard module.</p>
+              </div>
+              <a href="https://www.transportation.gov/individuals/aviation-consumer-protection/air-travel-consumer-reports" target="_blank" rel="noreferrer">Air Travel Consumer Reports ↗</a>
+            </div>
+            <div className="case-content-grid">
+              <div>
+                <ul className="case-list">
+                  <li><strong>Table 1A:</strong> reporting operating-carrier on-time performance.</li>
+                  <li><strong>Table 1B:</strong> marketing-carrier monthly on-time performance.</li>
+                  <li><strong>Table 1D:</strong> year-to-date carrier performance.</li>
+                </ul>
+              </div>
+              <div>
+                <ul className="case-list">
+                  <li><strong>Tables 6A / 6C:</strong> cancellations and diversions.</li>
+                  <li><strong>Table 7A:</strong> delay causes.</li>
+                  <li>Derived percentages are labelled as calculations from published counts.</li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          <div className="case-note case-note-neutral">
+            <strong>Reporting-basis transparency</strong>
+            <p>
+              The monthly trend uses the Delta Air Lines sub-row from the
+              marketing-carrier monthly table, while the monthly operating
+              summary and carrier comparison use reporting operating-carrier
+              tables. Year-to-date measures use the corresponding year-to-date
+              reporting table. These reporting bases are identified in the
+              dashboard rather than combined as though they were identical.
+            </p>
+          </div>
+
+          <div className="case-note case-note-warning">
+            <strong>Scope and limitations</strong>
+            <p>
+              This is an independent portfolio project and is not affiliated
+              with or endorsed by Delta Air Lines, the U.S. Department of
+              Transportation or the Bureau of Transportation Statistics. The
+              current dashboard contains published aggregate records; it does
+              not yet ingest the full flight-by-flight BTS CSV dataset.
+            </p>
+            <p>
+              It does not contain airline-internal information, private
+              passenger records, live flight locations or verified individual
+              flight itineraries. It therefore does not claim live flight
+              tracking, flight-level operational histories or predictive delay
+              outputs. Percentages calculated from published counts are
+              descriptive derived values, not separately reported predictions.
+            </p>
+          </div>
+
+          <div className="case-source-links">
+            <a href="https://www.transportation.gov/sites/dot.gov/files/2026-11/November%202026%20ATCR%2011-19-2026.pdf?pubDate=20261128" target="_blank" rel="noreferrer">U.S. DOT November 2026 report ↗</a>
+            <a href="https://www.transtats.bts.gov/ONTIME/Index.aspx" target="_blank" rel="noreferrer">BTS on-time performance data ↗</a>
+            <a href="https://www.transtats.bts.gov/releaseinfo.asp" target="_blank" rel="noreferrer">BTS release information ↗</a>
+            <a href="https://github.com/yashshelke9129-droid/AIRLINE-360" target="_blank" rel="noreferrer">Project repository ↗</a>
           </div>
         </article>
 
